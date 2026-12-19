@@ -1,0 +1,297 @@
+[
+    {
+        "id": "0143d8fc6f88b9a7134564f02a1eb45d492008262abbfde67e0edef584b0f853",
+        "source": "Yle",
+        "title": "Mielenosoitukset jatkuvat Israelissa – Netanjahu vannoi kaatavansa Eisenkotin hallituksen",
+        "summary": "Tel Aviviin odotetaan lauantaina noin 20 000 edellisen pääministerin Benjamin Netanjahun hallituksen tukijaa.",
+        "url": "https://yle.fi/a/74-20263321?origin=rss",
+        "published_at": "2026-12-19T19:03:38Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "66ff07c57f14167ed41d5d1fdbef8a95b2e11a3e4fc3bb2a283f04514e406fd4",
+        "source": "Yle",
+        "title": "Jäätyminen vaivaa jälleen tuulivoimaloita",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20263323?origin=rss",
+        "published_at": "2026-12-19T18:38:44Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "e3180fdba60581e4a83757f84db40cc2ae66b3e8804d202f464ce3288929c262",
+        "source": "Yle",
+        "title": "NYT: Venäjän vakoojat Serbian tehdasräjähdysten taustalla, arvioi USA:n tiedustelu",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20263324?origin=rss",
+        "published_at": "2026-12-19T18:37:29Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "afe10a4cb56dbb7ad03c425bcc536b8c4ea794b5043d650556f77a9ff2da9b69",
+        "source": "Yle",
+        "title": "Tältä näyttää, kun koko kaupunginosa muuttuu joulukalenteriksi",
+        "summary": "Joulukalenteri-ikkunat ilahduttavat Tampereen Pispalassa jo kymmenettä kertaa. Tänä vuonna tontuilla on Linnan juhlat ja pukki saa apua eläimiltä.",
+        "url": "https://yle.fi/a/74-20262469?origin=rss",
+        "published_at": "2026-12-19T18:05:02Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Tampere",
+                "municipality_code": "837",
+                "region": "Pirkanmaa",
+                "region_code": "06",
+                "matched_text": "Tampereen",
+                "location_level": "municipality",
+                "latitude": 61.64929,
+                "longitude": 23.921902
+            }
+        ],
+        "primary_location": "Tampere",
+        "location_status": "identified"
+    },
+    {
+        "id": "6b05cd3938049391d0825c8c6381210468c12fd0adb299685f1bc1e13ba2864c",
+        "source": "Yle",
+        "title": "Ice Cage täyttää Suomen isoimmat areenat – kysyimme, mikä siinä viehättää",
+        "summary": "Lauantai-illan Ice Cage -kamppailutapahtuma Helsinki Areenalla on loppuunmyyty.",
+        "url": "https://yle.fi/a/74-20263295?origin=rss",
+        "published_at": "2026-12-19T17:15:03Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Helsinki",
+                "municipality_code": "091",
+                "region": "Uusimaa",
+                "region_code": "01",
+                "matched_text": "Helsinki",
+                "location_level": "municipality",
+                "latitude": 60.212184,
+                "longitude": 25.014733
+            }
+        ],
+        "primary_location": "Helsinki",
+        "location_status": "identified"
+    },
+    {
+        "id": "c2bbe3d206dffba5809d2a07020a579038f57d8e776160dd2b40f2f1b5564e88",
+        "source": "Yle",
+        "title": "Datakeskusbuumi ajaa Viron kantaverkon äärirajoille – nyt tuli ensimmäinen hylätty hakemus",
+        "summary": "Viro on pitänyt sähköverkkoon liittymisen edullisena houkutellakseen uutta teollisuutta. Tämä on johtanut epävarmoihin datakeskusten liittymisvarauksiin.",
+        "url": "https://yle.fi/a/74-20263152?origin=rss",
+        "published_at": "2026-12-19T17:10:45Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "0408a9760b374ab6a95a252f105f4ebd98b6b1d1ebf3731eca4d38b01a9a86b8",
+        "source": "Yle",
+        "title": "Yksi kuoli liikenneonnettomuudessa Seinäjoella",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20263319?origin=rss",
+        "published_at": "2026-12-19T17:08:07Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Seinäjoki",
+                "municipality_code": "743",
+                "region": "Etelä-Pohjanmaa",
+                "region_code": "14",
+                "matched_text": "Seinäjoella",
+                "location_level": "municipality",
+                "latitude": 62.702552,
+                "longitude": 23.019217
+            }
+        ],
+        "primary_location": "Seinäjoki",
+        "location_status": "identified"
+    },
+    {
+        "id": "b6e03844fe6a10c7f8fba80607482903386eecdcd1abed4424fbe8c99243bc5b",
+        "source": "Yle",
+        "title": "Saksa muisti Berliinin joulutori-iskun uhreja – iskusta kymmenen vuotta",
+        "summary": "Liittokansleri Friedrich Merzin mukaan isku jätti syvät haavat. Hän lupasi, että Saksa tekee kaikkensa pitääkseen joulutorit turvallisina.",
+        "url": "https://yle.fi/a/74-20263318?origin=rss",
+        "published_at": "2026-12-19T17:01:59Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "0919ba6f1e1d683fee3a7df0f6412d7c60eaeb799b08e9f31cb63eb8a93b42d2",
+        "source": "Yle",
+        "title": "Suvilahden skeittipuisto saattaa sittenkin säästyä, kertoo Mikko Leppilampi: ”Olen erittäin huojentunut”",
+        "summary": "Suvilahti Event Hubin puuhamies Mikko Leppilampi kertoo olleensa itsekin aikanaan innokas rullalautailija.",
+        "url": "https://yle.fi/a/74-20263314?origin=rss",
+        "published_at": "2026-12-19T16:46:06Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "64255e6516633e3ac2733154219def8f603e5605ddd97a3659eb719067b3f6ea",
+        "source": "Yle",
+        "title": "Nämä joulujuomat villitsevät nyt maailmalla",
+        "summary": "Ylen kirjeenvaihtajat testasivat joulun hittijuomat Saksassa, Yhdysvalloissa, Puolassa ja Ruotsissa. Näin juomat maistuivat.",
+        "url": "https://yle.fi/a/74-20260435?origin=rss",
+        "published_at": "2026-12-19T16:31:51Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "a784b733bf335196bcffcf5a6b0c77cd94c71a0e60fd800ed6e84fcf6f1dc5bc",
+        "source": "Yle",
+        "title": "Salakuljettajien ilmapallot osuivat lentokoneeseen Liettuassa",
+        "summary": "Ilmapallot olivat peräisin Valko-Venäjältä. Ne sisälsivät savukkeita.",
+        "url": "https://yle.fi/a/74-20263317?origin=rss",
+        "published_at": "2026-12-19T16:24:47Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "771886ac4db575c3b60e53a3d6755c02796d5ec2e06669d9fef6e8529513a35a",
+        "source": "Yle",
+        "title": "IL: Vartija kuollut Tampereella, lähti seuraamaan anastuksesta epäiltyä",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20263316?origin=rss",
+        "published_at": "2026-12-19T15:51:35Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Tampere",
+                "municipality_code": "837",
+                "region": "Pirkanmaa",
+                "region_code": "06",
+                "matched_text": "Tampereella",
+                "location_level": "municipality",
+                "latitude": 61.64929,
+                "longitude": 23.921902
+            }
+        ],
+        "primary_location": "Tampere",
+        "location_status": "identified"
+    },
+    {
+        "id": "bdd658c5490fca50f4205a3e025cddeb5623786048096991970523a4b9211587",
+        "source": "Yle",
+        "title": "Influenssa A-virus jyllää Suomessa – THL: ”Korkean epidemiakynnyksen raja on nyt ylitetty”",
+        "summary": "Kuluvan viikon aikana THL:n tartuntatautirekisteriin on kirjattu jo yli 620 tapausta.",
+        "url": "https://yle.fi/a/74-20263311?origin=rss",
+        "published_at": "2026-12-19T15:36:31Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "bfc9f7c7b077f61f96c4b79135d75640641b7e7fc42a78d69769e129658cd27c",
+        "source": "Yle",
+        "title": "Lastenkirjojen lainausmäärien kasvu jatkuu – ”Muakaan ei alussa kiinnostanut lukea”, joensuulainen Eemil Saari myöntää",
+        "summary": "Lasten ja nuorten kirjojen lainausinnon kasvu on jatkunut viisi vuotta. Pohjois-Karjalan kirjastoista lainattiin viime vuonna yli miljoona lasten kirjaa.",
+        "url": "https://yle.fi/a/74-20262545?origin=rss",
+        "published_at": "2026-12-19T15:12:06Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "d5657d57612e662c5808e13c639f5a973d5b7e81242c8f1186ae96dec9ad125e",
+        "source": "Yle",
+        "title": "Tavoite 300 uudesta ampumaradasta ei täyty helpolla – Ilmajoelle jättipotti joululahjarahaa",
+        "summary": "Kaikkiaan ensi vuoden talousarvioon lisätään avustuksia ampumaradoille lähes kaksi miljoonaa euroa. Ilmajoelle saadaan 300 000 eurolla uusi 300 metrin rata.",
+        "url": "https://yle.fi/a/74-20262291?origin=rss",
+        "published_at": "2026-12-19T14:31:18Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "7e615bd5eeb87919b6e6807c275785494a318914220c8c5388fea267ed7d72f6",
+        "source": "Yle",
+        "title": "Helsingin kaupunginvaltuutettu Anni Sinnemäki ehdolle eduskuntavaaleihin",
+        "summary": "Vihreiden entinen puheenjohtaja, entinen kansanedustaja ja Helsingin entinen apulaispormestari Anni Sinnemäki lähtee eduskuntavaaliehdokkaaksi.",
+        "url": "https://yle.fi/a/74-20263308?origin=rss",
+        "published_at": "2026-12-19T13:31:34Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Helsinki",
+                "municipality_code": "091",
+                "region": "Uusimaa",
+                "region_code": "01",
+                "matched_text": "Helsingin",
+                "location_level": "municipality",
+                "latitude": 60.212184,
+                "longitude": 25.014733
+            }
+        ],
+        "primary_location": "Helsinki",
+        "location_status": "identified"
+    },
+    {
+        "id": "74515ebdd868763116e12b234d2974e6c99a6a7906e4a4b7d2f84ac728cdb439",
+        "source": "Yle",
+        "title": "Jumalanpalveluksissakin hyödynnetään tekoälyä – Savonlinnassa saarna kääntyy yli sadalle kielelle",
+        "summary": "Jumalanpalveluksia tulkataan tekoälyn avulla jo ainakin yksittäisissä seurakunnissa Suomessa. Se palvelee erikielisiä ja kuulorajoitteisia ihmisiä.",
+        "url": "https://yle.fi/a/74-20262726?origin=rss",
+        "published_at": "2026-12-19T13:31:03Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "0848b7201d994095574ce440d825fdb06f845a7d2576e4858876192103637a16",
+        "source": "Yle",
+        "title": "Analyysi: Uhkaus ”ilmaisesta joulusta” sai Ranskassa kauppiaat varpailleen",
+        "summary": "Ranskassa pelätään, että ryöstelyt ja väkivaltaisuudet toistuvat juuri ennen joulua, kirjoittaa Ranskan-toimittaja Miina Väisänen.",
+        "url": "https://yle.fi/a/74-20263306?origin=rss",
+        "published_at": "2026-12-19T13:01:47Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "e27d1fba7a84ca8bd7e7d9fefb18d598dde5b0a6c16fbcbd0938683a85b0f072",
+        "source": "Yle",
+        "title": "Uhri kuoli vakaviin kaulavammoihin ja verenvuotoon Sastamalassa – 37-vuotias mies sai murhatuomion",
+        "summary": "Käräjäoikeus piti tekoa murhana, koska tappo oli tehty erityisen raa'alla tavalla. Käytössä oli useita vaarallisia tekovälineitä.",
+        "url": "https://yle.fi/a/74-20263199?origin=rss",
+        "published_at": "2026-12-19T12:17:19Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    },
+    {
+        "id": "87639c58d19a0277e699a8603997ead44809214f737a21ba2b6b472c2dc870aa",
+        "source": "Yle",
+        "title": "Työntekijä putosi kuolemaan turvavaljaista huolimatta – viranomainen tarkastaa Parolan työmaan",
+        "summary": "Työsuojeluviranomainen tarkastaa Parolan työmaan ensi viikolla kuolemaan johtaneen tapaturman jälkeen. Työntekijä putosi perjantaina katolta ja kuoli.",
+        "url": "https://yle.fi/a/74-20263302?origin=rss",
+        "published_at": "2026-12-19T11:46:59Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [],
+        "primary_location": null,
+        "location_status": "not_identified"
+    }
+]

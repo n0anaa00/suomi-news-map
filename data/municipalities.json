@@ -1,0 +1,2466 @@
+[
+  {
+    "code": "018",
+    "name": "Askola",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.54194,
+    "longitude": 25.592929
+  },
+  {
+    "code": "049",
+    "name": "Espoo",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.247081,
+    "longitude": 24.645432
+  },
+  {
+    "code": "078",
+    "name": "Hanko",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 59.872251,
+    "longitude": 23.133371
+  },
+  {
+    "code": "091",
+    "name": "Helsinki",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.212184,
+    "longitude": 25.014733
+  },
+  {
+    "code": "092",
+    "name": "Vantaa",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.317115,
+    "longitude": 24.951155
+  },
+  {
+    "code": "106",
+    "name": "Hyvinkää",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.613455,
+    "longitude": 24.824675
+  },
+  {
+    "code": "149",
+    "name": "Inkoo",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.082158,
+    "longitude": 24.049233
+  },
+  {
+    "code": "186",
+    "name": "Järvenpää",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.482585,
+    "longitude": 25.106184
+  },
+  {
+    "code": "224",
+    "name": "Karkkila",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.556879,
+    "longitude": 24.251097
+  },
+  {
+    "code": "235",
+    "name": "Kauniainen",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.21445,
+    "longitude": 24.725815
+  },
+  {
+    "code": "245",
+    "name": "Kerava",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.401792,
+    "longitude": 25.11438
+  },
+  {
+    "code": "257",
+    "name": "Kirkkonummi",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.135218,
+    "longitude": 24.477801
+  },
+  {
+    "code": "407",
+    "name": "Lapinjärvi",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.625807,
+    "longitude": 26.219254
+  },
+  {
+    "code": "434",
+    "name": "Loviisa",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.467639,
+    "longitude": 26.245525
+  },
+  {
+    "code": "444",
+    "name": "Lohja",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.389869,
+    "longitude": 23.958891
+  },
+  {
+    "code": "504",
+    "name": "Myrskylä",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.650256,
+    "longitude": 25.817976
+  },
+  {
+    "code": "505",
+    "name": "Mäntsälä",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.676987,
+    "longitude": 25.285336
+  },
+  {
+    "code": "543",
+    "name": "Nurmijärvi",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.439742,
+    "longitude": 24.732618
+  },
+  {
+    "code": "611",
+    "name": "Pornainen",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.467279,
+    "longitude": 25.370761
+  },
+  {
+    "code": "616",
+    "name": "Pukkila",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.647048,
+    "longitude": 25.577777
+  },
+  {
+    "code": "638",
+    "name": "Porvoo",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.392111,
+    "longitude": 25.653941
+  },
+  {
+    "code": "710",
+    "name": "Raasepori",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.032276,
+    "longitude": 23.411569
+  },
+  {
+    "code": "753",
+    "name": "Sipoo",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.389622,
+    "longitude": 25.269316
+  },
+  {
+    "code": "755",
+    "name": "Siuntio",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.169344,
+    "longitude": 24.165391
+  },
+  {
+    "code": "858",
+    "name": "Tuusula",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.452254,
+    "longitude": 24.978088
+  },
+  {
+    "code": "927",
+    "name": "Vihti",
+    "region_code": "01",
+    "region": "Uusimaa",
+    "latitude": 60.434949,
+    "longitude": 24.353807
+  },
+  {
+    "code": "918",
+    "name": "Vehmaa",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.703212,
+    "longitude": 21.666745
+  },
+  {
+    "code": "853",
+    "name": "Turku",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.575559,
+    "longitude": 22.3702
+  },
+  {
+    "code": "895",
+    "name": "Uusikaupunki",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.818639,
+    "longitude": 21.481625
+  },
+  {
+    "code": "833",
+    "name": "Taivassalo",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.567839,
+    "longitude": 21.615813
+  },
+  {
+    "code": "761",
+    "name": "Somero",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.616967,
+    "longitude": 23.572768
+  },
+  {
+    "code": "734",
+    "name": "Salo",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.353806,
+    "longitude": 23.384831
+  },
+  {
+    "code": "704",
+    "name": "Rusko",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.613206,
+    "longitude": 22.301752
+  },
+  {
+    "code": "738",
+    "name": "Sauvo",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.312895,
+    "longitude": 22.693612
+  },
+  {
+    "code": "680",
+    "name": "Raisio",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.488031,
+    "longitude": 22.154115
+  },
+  {
+    "code": "631",
+    "name": "Pyhäranta",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.982059,
+    "longitude": 21.527986
+  },
+  {
+    "code": "636",
+    "name": "Pöytyä",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.775999,
+    "longitude": 22.573446
+  },
+  {
+    "code": "538",
+    "name": "Nousiainen",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.652262,
+    "longitude": 22.1574
+  },
+  {
+    "code": "503",
+    "name": "Mynämäki",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.737661,
+    "longitude": 22.091298
+  },
+  {
+    "code": "529",
+    "name": "Naantali",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.408986,
+    "longitude": 21.899772
+  },
+  {
+    "code": "561",
+    "name": "Oripää",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.857997,
+    "longitude": 22.683036
+  },
+  {
+    "code": "577",
+    "name": "Paimio",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.470158,
+    "longitude": 22.724407
+  },
+  {
+    "code": "480",
+    "name": "Marttila",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.615005,
+    "longitude": 22.941729
+  },
+  {
+    "code": "481",
+    "name": "Masku",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.553868,
+    "longitude": 21.989495
+  },
+  {
+    "code": "445",
+    "name": "Parainen",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.276368,
+    "longitude": 22.277986
+  },
+  {
+    "code": "430",
+    "name": "Loimaa",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.904871,
+    "longitude": 23.023085
+  },
+  {
+    "code": "423",
+    "name": "Lieto",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.555791,
+    "longitude": 22.606295
+  },
+  {
+    "code": "322",
+    "name": "Kemiönsaari",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.119133,
+    "longitude": 22.651997
+  },
+  {
+    "code": "400",
+    "name": "Laitila",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.871316,
+    "longitude": 21.809326
+  },
+  {
+    "code": "304",
+    "name": "Kustavi",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.530114,
+    "longitude": 21.42388
+  },
+  {
+    "code": "284",
+    "name": "Koski Tl",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.662768,
+    "longitude": 23.123484
+  },
+  {
+    "code": "202",
+    "name": "Kaarina",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.421163,
+    "longitude": 22.457449
+  },
+  {
+    "code": "019",
+    "name": "Aura",
+    "region_code": "02",
+    "region": "Varsinais-Suomi",
+    "latitude": 60.654474,
+    "longitude": 22.523035
+  },
+  {
+    "code": "050",
+    "name": "Eura",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.093996,
+    "longitude": 22.130071
+  },
+  {
+    "code": "051",
+    "name": "Eurajoki",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.304555,
+    "longitude": 21.68275
+  },
+  {
+    "code": "102",
+    "name": "Huittinen",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.156926,
+    "longitude": 22.716042
+  },
+  {
+    "code": "079",
+    "name": "Harjavalta",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.322461,
+    "longitude": 22.148247
+  },
+  {
+    "code": "181",
+    "name": "Jämijärvi",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.854507,
+    "longitude": 22.662257
+  },
+  {
+    "code": "214",
+    "name": "Kankaanpää",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.922594,
+    "longitude": 22.337994
+  },
+  {
+    "code": "271",
+    "name": "Kokemäki",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.340547,
+    "longitude": 22.412587
+  },
+  {
+    "code": "230",
+    "name": "Karvia",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 62.157201,
+    "longitude": 22.6013
+  },
+  {
+    "code": "484",
+    "name": "Merikarvia",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.899118,
+    "longitude": 21.574927
+  },
+  {
+    "code": "531",
+    "name": "Nakkila",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.367663,
+    "longitude": 21.929636
+  },
+  {
+    "code": "608",
+    "name": "Pomarkku",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.717717,
+    "longitude": 22.076923
+  },
+  {
+    "code": "609",
+    "name": "Pori",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.576922,
+    "longitude": 22.104077
+  },
+  {
+    "code": "684",
+    "name": "Rauma",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.11744,
+    "longitude": 21.675375
+  },
+  {
+    "code": "747",
+    "name": "Siikainen",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.879271,
+    "longitude": 21.927414
+  },
+  {
+    "code": "783",
+    "name": "Säkylä",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.054006,
+    "longitude": 22.411788
+  },
+  {
+    "code": "886",
+    "name": "Ulvila",
+    "region_code": "04",
+    "region": "Satakunta",
+    "latitude": 61.495772,
+    "longitude": 22.134652
+  },
+  {
+    "code": "834",
+    "name": "Tammela",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.80298,
+    "longitude": 23.867919
+  },
+  {
+    "code": "694",
+    "name": "Riihimäki",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.709523,
+    "longitude": 24.736862
+  },
+  {
+    "code": "433",
+    "name": "Loppi",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.67486,
+    "longitude": 24.33015
+  },
+  {
+    "code": "165",
+    "name": "Janakkala",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.884888,
+    "longitude": 24.693706
+  },
+  {
+    "code": "169",
+    "name": "Jokioinen",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.843791,
+    "longitude": 23.441769
+  },
+  {
+    "code": "109",
+    "name": "Hämeenlinna",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 61.051873,
+    "longitude": 24.8208
+  },
+  {
+    "code": "103",
+    "name": "Humppila",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.951025,
+    "longitude": 23.39092
+  },
+  {
+    "code": "082",
+    "name": "Hattula",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 61.041908,
+    "longitude": 24.348996
+  },
+  {
+    "code": "086",
+    "name": "Hausjärvi",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.789182,
+    "longitude": 24.957853
+  },
+  {
+    "code": "061",
+    "name": "Forssa",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.901342,
+    "longitude": 23.621073
+  },
+  {
+    "code": "981",
+    "name": "Ypäjä",
+    "region_code": "05",
+    "region": "Kanta-Häme",
+    "latitude": 60.794663,
+    "longitude": 23.280489
+  },
+  {
+    "code": "908",
+    "name": "Valkeakoski",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.208232,
+    "longitude": 24.098355
+  },
+  {
+    "code": "922",
+    "name": "Vesilahti",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.301331,
+    "longitude": 23.478414
+  },
+  {
+    "code": "936",
+    "name": "Virrat",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 62.306124,
+    "longitude": 23.656539
+  },
+  {
+    "code": "980",
+    "name": "Ylöjärvi",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.84636,
+    "longitude": 23.723493
+  },
+  {
+    "code": "020",
+    "name": "Akaa",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.166819,
+    "longitude": 23.727404
+  },
+  {
+    "code": "108",
+    "name": "Hämeenkyrö",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.619218,
+    "longitude": 23.190534
+  },
+  {
+    "code": "143",
+    "name": "Ikaalinen",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.836029,
+    "longitude": 23.206094
+  },
+  {
+    "code": "211",
+    "name": "Kangasala",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.498011,
+    "longitude": 24.456638
+  },
+  {
+    "code": "177",
+    "name": "Juupajoki",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.783906,
+    "longitude": 24.465434
+  },
+  {
+    "code": "418",
+    "name": "Lempäälä",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.345387,
+    "longitude": 23.770268
+  },
+  {
+    "code": "250",
+    "name": "Kihniö",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 62.223243,
+    "longitude": 23.193803
+  },
+  {
+    "code": "291",
+    "name": "Kuhmoinen",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.623909,
+    "longitude": 25.15899
+  },
+  {
+    "code": "702",
+    "name": "Ruovesi",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.981063,
+    "longitude": 24.060051
+  },
+  {
+    "code": "837",
+    "name": "Tampere",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.64929,
+    "longitude": 23.921902
+  },
+  {
+    "code": "790",
+    "name": "Sastamala",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.445474,
+    "longitude": 22.851793
+  },
+  {
+    "code": "887",
+    "name": "Urjala",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.090502,
+    "longitude": 23.469377
+  },
+  {
+    "code": "604",
+    "name": "Pirkkala",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.415886,
+    "longitude": 23.579881
+  },
+  {
+    "code": "581",
+    "name": "Parkano",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 62.118289,
+    "longitude": 22.943714
+  },
+  {
+    "code": "635",
+    "name": "Pälkäne",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.372236,
+    "longitude": 24.538829
+  },
+  {
+    "code": "619",
+    "name": "Punkalaidun",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.112733,
+    "longitude": 23.140055
+  },
+  {
+    "code": "508",
+    "name": "Mänttä-Vilppula",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 62.083865,
+    "longitude": 24.437967
+  },
+  {
+    "code": "536",
+    "name": "Nokia",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.452954,
+    "longitude": 23.358013
+  },
+  {
+    "code": "562",
+    "name": "Orivesi",
+    "region_code": "06",
+    "region": "Pirkanmaa",
+    "latitude": 61.671117,
+    "longitude": 24.443078
+  },
+  {
+    "code": "560",
+    "name": "Orimattila",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 60.816091,
+    "longitude": 25.781805
+  },
+  {
+    "code": "576",
+    "name": "Padasjoki",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 61.365197,
+    "longitude": 25.203683
+  },
+  {
+    "code": "781",
+    "name": "Sysmä",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 61.514874,
+    "longitude": 25.687237
+  },
+  {
+    "code": "316",
+    "name": "Kärkölä",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 60.859706,
+    "longitude": 25.248147
+  },
+  {
+    "code": "398",
+    "name": "Lahti",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 60.991742,
+    "longitude": 25.831405
+  },
+  {
+    "code": "111",
+    "name": "Heinola",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 61.239873,
+    "longitude": 26.158054
+  },
+  {
+    "code": "098",
+    "name": "Hollola",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 61.011069,
+    "longitude": 25.297567
+  },
+  {
+    "code": "142",
+    "name": "Iitti",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 60.955954,
+    "longitude": 26.286301
+  },
+  {
+    "code": "081",
+    "name": "Hartola",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 61.592,
+    "longitude": 26.085426
+  },
+  {
+    "code": "016",
+    "name": "Asikkala",
+    "region_code": "07",
+    "region": "Päijät-Häme",
+    "latitude": 61.234853,
+    "longitude": 25.555338
+  },
+  {
+    "code": "075",
+    "name": "Hamina",
+    "region_code": "08",
+    "region": "Kymenlaakso",
+    "latitude": 60.66688,
+    "longitude": 27.231992
+  },
+  {
+    "code": "285",
+    "name": "Kotka",
+    "region_code": "08",
+    "region": "Kymenlaakso",
+    "latitude": 60.562701,
+    "longitude": 26.889505
+  },
+  {
+    "code": "286",
+    "name": "Kouvola",
+    "region_code": "08",
+    "region": "Kymenlaakso",
+    "latitude": 60.927687,
+    "longitude": 26.852894
+  },
+  {
+    "code": "624",
+    "name": "Pyhtää",
+    "region_code": "08",
+    "region": "Kymenlaakso",
+    "latitude": 60.536823,
+    "longitude": 26.646343
+  },
+  {
+    "code": "489",
+    "name": "Miehikkälä",
+    "region_code": "08",
+    "region": "Kymenlaakso",
+    "latitude": 60.743782,
+    "longitude": 27.652017
+  },
+  {
+    "code": "935",
+    "name": "Virolahti",
+    "region_code": "08",
+    "region": "Kymenlaakso",
+    "latitude": 60.571217,
+    "longitude": 27.60464
+  },
+  {
+    "code": "580",
+    "name": "Parikkala",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 61.644943,
+    "longitude": 29.603135
+  },
+  {
+    "code": "831",
+    "name": "Taipalsaari",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 61.225447,
+    "longitude": 28.045505
+  },
+  {
+    "code": "700",
+    "name": "Ruokolahti",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 61.405217,
+    "longitude": 28.71784
+  },
+  {
+    "code": "689",
+    "name": "Rautjärvi",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 61.35876,
+    "longitude": 29.204077
+  },
+  {
+    "code": "739",
+    "name": "Savitaipale",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 61.193138,
+    "longitude": 27.582539
+  },
+  {
+    "code": "405",
+    "name": "Lappeenranta",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 60.971451,
+    "longitude": 28.286865
+  },
+  {
+    "code": "416",
+    "name": "Lemi",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 61.082653,
+    "longitude": 27.818809
+  },
+  {
+    "code": "441",
+    "name": "Luumäki",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 60.926693,
+    "longitude": 27.537919
+  },
+  {
+    "code": "153",
+    "name": "Imatra",
+    "region_code": "09",
+    "region": "Etelä-Karjala",
+    "latitude": 61.183144,
+    "longitude": 28.864332
+  },
+  {
+    "code": "178",
+    "name": "Juva",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 61.788495,
+    "longitude": 27.832262
+  },
+  {
+    "code": "213",
+    "name": "Kangasniemi",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 62.059501,
+    "longitude": 26.577716
+  },
+  {
+    "code": "097",
+    "name": "Hirvensalmi",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 61.664064,
+    "longitude": 26.745383
+  },
+  {
+    "code": "046",
+    "name": "Enonkoski",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 62.143015,
+    "longitude": 28.842119
+  },
+  {
+    "code": "740",
+    "name": "Savonlinna",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 61.973238,
+    "longitude": 29.174149
+  },
+  {
+    "code": "768",
+    "name": "Sulkava",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 61.7432,
+    "longitude": 28.361219
+  },
+  {
+    "code": "593",
+    "name": "Pieksämäki",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 62.23499,
+    "longitude": 27.124989
+  },
+  {
+    "code": "623",
+    "name": "Puumala",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 61.526906,
+    "longitude": 28.339046
+  },
+  {
+    "code": "681",
+    "name": "Rantasalmi",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 62.067762,
+    "longitude": 28.277007
+  },
+  {
+    "code": "491",
+    "name": "Mikkeli",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 61.718877,
+    "longitude": 27.27526
+  },
+  {
+    "code": "507",
+    "name": "Mäntyharju",
+    "region_code": "10",
+    "region": "Etelä-Savo",
+    "latitude": 61.414455,
+    "longitude": 26.700631
+  },
+  {
+    "code": "595",
+    "name": "Pielavesi",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.291221,
+    "longitude": 26.755071
+  },
+  {
+    "code": "762",
+    "name": "Sonkajärvi",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.755103,
+    "longitude": 27.689132
+  },
+  {
+    "code": "749",
+    "name": "Siilinjärvi",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.093349,
+    "longitude": 27.689725
+  },
+  {
+    "code": "686",
+    "name": "Rautalampi",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.706887,
+    "longitude": 26.709085
+  },
+  {
+    "code": "687",
+    "name": "Rautavaara",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.482573,
+    "longitude": 28.381879
+  },
+  {
+    "code": "844",
+    "name": "Tervo",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.952245,
+    "longitude": 26.762899
+  },
+  {
+    "code": "778",
+    "name": "Suonenjoki",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.665066,
+    "longitude": 27.216712
+  },
+  {
+    "code": "857",
+    "name": "Tuusniemi",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.767545,
+    "longitude": 28.496984
+  },
+  {
+    "code": "171",
+    "name": "Joroinen",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.189295,
+    "longitude": 27.798779
+  },
+  {
+    "code": "204",
+    "name": "Kaavi",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.937145,
+    "longitude": 28.720736
+  },
+  {
+    "code": "140",
+    "name": "Iisalmi",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.510248,
+    "longitude": 27.22479
+  },
+  {
+    "code": "420",
+    "name": "Leppävirta",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.488803,
+    "longitude": 27.911614
+  },
+  {
+    "code": "402",
+    "name": "Lapinlahti",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.348624,
+    "longitude": 27.577796
+  },
+  {
+    "code": "297",
+    "name": "Kuopio",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.011508,
+    "longitude": 28.17412
+  },
+  {
+    "code": "263",
+    "name": "Kiuruvesi",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.730934,
+    "longitude": 26.56274
+  },
+  {
+    "code": "239",
+    "name": "Keitele",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.203819,
+    "longitude": 26.300684
+  },
+  {
+    "code": "925",
+    "name": "Vieremä",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 63.821659,
+    "longitude": 27.043559
+  },
+  {
+    "code": "915",
+    "name": "Varkaus",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.254799,
+    "longitude": 28.304816
+  },
+  {
+    "code": "921",
+    "name": "Vesanto",
+    "region_code": "11",
+    "region": "Pohjois-Savo",
+    "latitude": 62.89412,
+    "longitude": 26.373425
+  },
+  {
+    "code": "260",
+    "name": "Kitee",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 61.980148,
+    "longitude": 29.983223
+  },
+  {
+    "code": "276",
+    "name": "Kontiolahti",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.823778,
+    "longitude": 29.844314
+  },
+  {
+    "code": "309",
+    "name": "Outokumpu",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.712233,
+    "longitude": 28.983971
+  },
+  {
+    "code": "422",
+    "name": "Lieksa",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 63.378897,
+    "longitude": 30.213204
+  },
+  {
+    "code": "426",
+    "name": "Liperi",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.549617,
+    "longitude": 29.351586
+  },
+  {
+    "code": "146",
+    "name": "Ilomantsi",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.778517,
+    "longitude": 30.984081
+  },
+  {
+    "code": "167",
+    "name": "Joensuu",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.652027,
+    "longitude": 30.449999
+  },
+  {
+    "code": "176",
+    "name": "Juuka",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 63.229768,
+    "longitude": 29.144508
+  },
+  {
+    "code": "090",
+    "name": "Heinävesi",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.444041,
+    "longitude": 28.673921
+  },
+  {
+    "code": "848",
+    "name": "Tohmajärvi",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.248522,
+    "longitude": 30.380144
+  },
+  {
+    "code": "707",
+    "name": "Rääkkylä",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.270063,
+    "longitude": 29.67968
+  },
+  {
+    "code": "607",
+    "name": "Polvijärvi",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 62.888412,
+    "longitude": 29.335851
+  },
+  {
+    "code": "541",
+    "name": "Nurmes",
+    "region_code": "12",
+    "region": "Pohjois-Karjala",
+    "latitude": 63.59608,
+    "longitude": 29.063702
+  },
+  {
+    "code": "500",
+    "name": "Muurame",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.156191,
+    "longitude": 25.66293
+  },
+  {
+    "code": "495",
+    "name": "Multia",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.494358,
+    "longitude": 24.865589
+  },
+  {
+    "code": "592",
+    "name": "Petäjävesi",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.281114,
+    "longitude": 25.247997
+  },
+  {
+    "code": "601",
+    "name": "Pihtipudas",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 63.429573,
+    "longitude": 25.548109
+  },
+  {
+    "code": "729",
+    "name": "Saarijärvi",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.706032,
+    "longitude": 25.001534
+  },
+  {
+    "code": "850",
+    "name": "Toivakka",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.10728,
+    "longitude": 26.097811
+  },
+  {
+    "code": "892",
+    "name": "Uurainen",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.459353,
+    "longitude": 25.392153
+  },
+  {
+    "code": "077",
+    "name": "Hankasalmi",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.378357,
+    "longitude": 26.504026
+  },
+  {
+    "code": "182",
+    "name": "Jämsä",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 61.921254,
+    "longitude": 24.989661
+  },
+  {
+    "code": "216",
+    "name": "Kannonkoski",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.970901,
+    "longitude": 25.307055
+  },
+  {
+    "code": "172",
+    "name": "Joutsa",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 61.829662,
+    "longitude": 26.129202
+  },
+  {
+    "code": "179",
+    "name": "Jyväskylä",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.139218,
+    "longitude": 25.836034
+  },
+  {
+    "code": "435",
+    "name": "Luhanka",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 61.790589,
+    "longitude": 25.691923
+  },
+  {
+    "code": "312",
+    "name": "Kyyjärvi",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 63.05526,
+    "longitude": 24.57316
+  },
+  {
+    "code": "275",
+    "name": "Konnevesi",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.644497,
+    "longitude": 26.371865
+  },
+  {
+    "code": "410",
+    "name": "Laukaa",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.382462,
+    "longitude": 26.034103
+  },
+  {
+    "code": "265",
+    "name": "Kivijärvi",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 63.184983,
+    "longitude": 25.052166
+  },
+  {
+    "code": "256",
+    "name": "Kinnula",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 63.321495,
+    "longitude": 25.033137
+  },
+  {
+    "code": "249",
+    "name": "Keuruu",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.273113,
+    "longitude": 24.60817
+  },
+  {
+    "code": "226",
+    "name": "Karstula",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.895673,
+    "longitude": 24.812872
+  },
+  {
+    "code": "931",
+    "name": "Viitasaari",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 63.061942,
+    "longitude": 25.872058
+  },
+  {
+    "code": "992",
+    "name": "Äänekoski",
+    "region_code": "13",
+    "region": "Keski-Suomi",
+    "latitude": 62.692448,
+    "longitude": 25.837611
+  },
+  {
+    "code": "989",
+    "name": "Ähtäri",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.551572,
+    "longitude": 24.237848
+  },
+  {
+    "code": "934",
+    "name": "Vimpeli",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 63.173116,
+    "longitude": 23.959241
+  },
+  {
+    "code": "232",
+    "name": "Kauhajoki",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.338139,
+    "longitude": 22.267994
+  },
+  {
+    "code": "233",
+    "name": "Kauhava",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 63.204406,
+    "longitude": 22.974078
+  },
+  {
+    "code": "218",
+    "name": "Karijoki",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.320764,
+    "longitude": 21.789903
+  },
+  {
+    "code": "300",
+    "name": "Kuortane",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.839056,
+    "longitude": 23.504379
+  },
+  {
+    "code": "301",
+    "name": "Kurikka",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.575324,
+    "longitude": 22.485021
+  },
+  {
+    "code": "408",
+    "name": "Lapua",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.925735,
+    "longitude": 23.156721
+  },
+  {
+    "code": "403",
+    "name": "Lappajärvi",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 63.189605,
+    "longitude": 23.563929
+  },
+  {
+    "code": "151",
+    "name": "Isojoki",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.118131,
+    "longitude": 21.915257
+  },
+  {
+    "code": "152",
+    "name": "Isokyrö",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.915395,
+    "longitude": 22.31144
+  },
+  {
+    "code": "145",
+    "name": "Ilmajoki",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.702154,
+    "longitude": 22.542067
+  },
+  {
+    "code": "052",
+    "name": "Evijärvi",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 63.389589,
+    "longitude": 23.441538
+  },
+  {
+    "code": "010",
+    "name": "Alavus",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.577205,
+    "longitude": 23.644298
+  },
+  {
+    "code": "005",
+    "name": "Alajärvi",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.940894,
+    "longitude": 23.762663
+  },
+  {
+    "code": "846",
+    "name": "Teuva",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.482642,
+    "longitude": 21.785634
+  },
+  {
+    "code": "759",
+    "name": "Soini",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.844854,
+    "longitude": 24.221354
+  },
+  {
+    "code": "743",
+    "name": "Seinäjoki",
+    "region_code": "14",
+    "region": "Etelä-Pohjanmaa",
+    "latitude": 62.702552,
+    "longitude": 23.019217
+  },
+  {
+    "code": "893",
+    "name": "Uusikaarlepyy",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 63.444675,
+    "longitude": 22.550843
+  },
+  {
+    "code": "905",
+    "name": "Vaasa",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 63.081947,
+    "longitude": 21.706823
+  },
+  {
+    "code": "598",
+    "name": "Pietarsaari",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 63.666294,
+    "longitude": 22.642401
+  },
+  {
+    "code": "599",
+    "name": "Pedersören kunta",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 63.566859,
+    "longitude": 22.979354
+  },
+  {
+    "code": "499",
+    "name": "Mustasaari",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 63.234166,
+    "longitude": 21.271241
+  },
+  {
+    "code": "475",
+    "name": "Maalahti",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 62.869208,
+    "longitude": 21.559133
+  },
+  {
+    "code": "545",
+    "name": "Närpiö",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 62.535846,
+    "longitude": 21.365321
+  },
+  {
+    "code": "399",
+    "name": "Laihia",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 62.886978,
+    "longitude": 22.004395
+  },
+  {
+    "code": "440",
+    "name": "Luoto",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 63.792285,
+    "longitude": 22.797201
+  },
+  {
+    "code": "287",
+    "name": "Kristiinankaupunki",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 62.205519,
+    "longitude": 21.568359
+  },
+  {
+    "code": "288",
+    "name": "Kruunupyy",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 63.598395,
+    "longitude": 23.344948
+  },
+  {
+    "code": "280",
+    "name": "Korsnäs",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 62.77239,
+    "longitude": 21.241879
+  },
+  {
+    "code": "231",
+    "name": "Kaskinen",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 62.408193,
+    "longitude": 21.257567
+  },
+  {
+    "code": "946",
+    "name": "Vöyri",
+    "region_code": "15",
+    "region": "Pohjanmaa",
+    "latitude": 63.224968,
+    "longitude": 22.289705
+  },
+  {
+    "code": "924",
+    "name": "Veteli",
+    "region_code": "16",
+    "region": "Keski-Pohjanmaa",
+    "latitude": 63.396651,
+    "longitude": 23.90219
+  },
+  {
+    "code": "236",
+    "name": "Kaustinen",
+    "region_code": "16",
+    "region": "Keski-Pohjanmaa",
+    "latitude": 63.58433,
+    "longitude": 23.796071
+  },
+  {
+    "code": "272",
+    "name": "Kokkola",
+    "region_code": "16",
+    "region": "Keski-Pohjanmaa",
+    "latitude": 63.784884,
+    "longitude": 23.495416
+  },
+  {
+    "code": "421",
+    "name": "Lestijärvi",
+    "region_code": "16",
+    "region": "Keski-Pohjanmaa",
+    "latitude": 63.490121,
+    "longitude": 24.757381
+  },
+  {
+    "code": "074",
+    "name": "Halsua",
+    "region_code": "16",
+    "region": "Keski-Pohjanmaa",
+    "latitude": 63.457803,
+    "longitude": 24.311708
+  },
+  {
+    "code": "217",
+    "name": "Kannus",
+    "region_code": "16",
+    "region": "Keski-Pohjanmaa",
+    "latitude": 63.945401,
+    "longitude": 23.946534
+  },
+  {
+    "code": "584",
+    "name": "Perho",
+    "region_code": "16",
+    "region": "Keski-Pohjanmaa",
+    "latitude": 63.21784,
+    "longitude": 24.454278
+  },
+  {
+    "code": "849",
+    "name": "Toholampi",
+    "region_code": "16",
+    "region": "Keski-Pohjanmaa",
+    "latitude": 63.706225,
+    "longitude": 24.332518
+  },
+  {
+    "code": "832",
+    "name": "Taivalkoski",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 65.55112,
+    "longitude": 28.465701
+  },
+  {
+    "code": "791",
+    "name": "Siikalatva",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.311957,
+    "longitude": 26.060354
+  },
+  {
+    "code": "785",
+    "name": "Vaala",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.523318,
+    "longitude": 26.841865
+  },
+  {
+    "code": "889",
+    "name": "Utajärvi",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.838432,
+    "longitude": 26.887319
+  },
+  {
+    "code": "859",
+    "name": "Tyrnävä",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.768225,
+    "longitude": 25.744387
+  },
+  {
+    "code": "746",
+    "name": "Sievi",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 63.820587,
+    "longitude": 24.696411
+  },
+  {
+    "code": "748",
+    "name": "Siikajoki",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.64561,
+    "longitude": 25.120115
+  },
+  {
+    "code": "691",
+    "name": "Reisjärvi",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 63.631258,
+    "longitude": 24.955503
+  },
+  {
+    "code": "615",
+    "name": "Pudasjärvi",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 65.533447,
+    "longitude": 26.969965
+  },
+  {
+    "code": "625",
+    "name": "Pyhäjoki",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.443744,
+    "longitude": 24.422371
+  },
+  {
+    "code": "626",
+    "name": "Pyhäjärvi",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 63.725214,
+    "longitude": 25.938486
+  },
+  {
+    "code": "630",
+    "name": "Pyhäntä",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.016311,
+    "longitude": 26.49105
+  },
+  {
+    "code": "678",
+    "name": "Raahe",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.554256,
+    "longitude": 24.594434
+  },
+  {
+    "code": "535",
+    "name": "Nivala",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 63.88903,
+    "longitude": 25.020347
+  },
+  {
+    "code": "563",
+    "name": "Oulainen",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.254753,
+    "longitude": 24.863945
+  },
+  {
+    "code": "564",
+    "name": "Oulu",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 65.193549,
+    "longitude": 25.796393
+  },
+  {
+    "code": "494",
+    "name": "Muhos",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.733617,
+    "longitude": 26.140377
+  },
+  {
+    "code": "483",
+    "name": "Merijärvi",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.294608,
+    "longitude": 24.495853
+  },
+  {
+    "code": "208",
+    "name": "Kalajoki",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.179923,
+    "longitude": 23.90531
+  },
+  {
+    "code": "139",
+    "name": "Ii",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 65.532223,
+    "longitude": 25.519664
+  },
+  {
+    "code": "069",
+    "name": "Haapajärvi",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 63.756548,
+    "longitude": 25.329986
+  },
+  {
+    "code": "071",
+    "name": "Haapavesi",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.127943,
+    "longitude": 25.335578
+  },
+  {
+    "code": "072",
+    "name": "Hailuoto",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 65.016923,
+    "longitude": 24.712747
+  },
+  {
+    "code": "009",
+    "name": "Alavieska",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.16425,
+    "longitude": 24.330522
+  },
+  {
+    "code": "425",
+    "name": "Liminka",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.689069,
+    "longitude": 25.427087
+  },
+  {
+    "code": "436",
+    "name": "Lumijoki",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.830653,
+    "longitude": 25.127635
+  },
+  {
+    "code": "317",
+    "name": "Kärsämäki",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 63.958927,
+    "longitude": 25.887161
+  },
+  {
+    "code": "305",
+    "name": "Kuusamo",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 65.991676,
+    "longitude": 29.366827
+  },
+  {
+    "code": "244",
+    "name": "Kempele",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.898446,
+    "longitude": 25.582135
+  },
+  {
+    "code": "977",
+    "name": "Ylivieska",
+    "region_code": "17",
+    "region": "Pohjois-Pohjanmaa",
+    "latitude": 64.084158,
+    "longitude": 24.661316
+  },
+  {
+    "code": "290",
+    "name": "Kuhmo",
+    "region_code": "18",
+    "region": "Kainuu",
+    "latitude": 64.181712,
+    "longitude": 29.690159
+  },
+  {
+    "code": "105",
+    "name": "Hyrynsalmi",
+    "region_code": "18",
+    "region": "Kainuu",
+    "latitude": 64.655696,
+    "longitude": 28.633071
+  },
+  {
+    "code": "205",
+    "name": "Kajaani",
+    "region_code": "18",
+    "region": "Kainuu",
+    "latitude": 64.110625,
+    "longitude": 27.295153
+  },
+  {
+    "code": "578",
+    "name": "Paltamo",
+    "region_code": "18",
+    "region": "Kainuu",
+    "latitude": 64.425741,
+    "longitude": 27.745911
+  },
+  {
+    "code": "620",
+    "name": "Puolanka",
+    "region_code": "18",
+    "region": "Kainuu",
+    "latitude": 64.877596,
+    "longitude": 27.827204
+  },
+  {
+    "code": "697",
+    "name": "Ristijärvi",
+    "region_code": "18",
+    "region": "Kainuu",
+    "latitude": 64.482219,
+    "longitude": 28.459936
+  },
+  {
+    "code": "765",
+    "name": "Sotkamo",
+    "region_code": "18",
+    "region": "Kainuu",
+    "latitude": 64.024511,
+    "longitude": 28.440601
+  },
+  {
+    "code": "777",
+    "name": "Suomussalmi",
+    "region_code": "18",
+    "region": "Kainuu",
+    "latitude": 65.037402,
+    "longitude": 28.901396
+  },
+  {
+    "code": "845",
+    "name": "Tervola",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 66.1325,
+    "longitude": 25.240143
+  },
+  {
+    "code": "851",
+    "name": "Tornio",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 66.057448,
+    "longitude": 24.239054
+  },
+  {
+    "code": "854",
+    "name": "Pello",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 66.733368,
+    "longitude": 24.304117
+  },
+  {
+    "code": "890",
+    "name": "Utsjoki",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 69.628782,
+    "longitude": 26.974064
+  },
+  {
+    "code": "758",
+    "name": "Sodankylä",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 67.796415,
+    "longitude": 26.964457
+  },
+  {
+    "code": "751",
+    "name": "Simo",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 65.860003,
+    "longitude": 25.393591
+  },
+  {
+    "code": "698",
+    "name": "Rovaniemi",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 66.666808,
+    "longitude": 25.845319
+  },
+  {
+    "code": "732",
+    "name": "Salla",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 67.119915,
+    "longitude": 28.887888
+  },
+  {
+    "code": "742",
+    "name": "Savukoski",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 67.668814,
+    "longitude": 28.629574
+  },
+  {
+    "code": "683",
+    "name": "Ranua",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 65.994616,
+    "longitude": 26.636456
+  },
+  {
+    "code": "614",
+    "name": "Posio",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 66.168753,
+    "longitude": 27.994869
+  },
+  {
+    "code": "583",
+    "name": "Pelkosenniemi",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 67.139407,
+    "longitude": 27.590679
+  },
+  {
+    "code": "498",
+    "name": "Muonio",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 67.798177,
+    "longitude": 23.836556
+  },
+  {
+    "code": "148",
+    "name": "Inari",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 69.074427,
+    "longitude": 27.314073
+  },
+  {
+    "code": "047",
+    "name": "Enontekiö",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 68.693081,
+    "longitude": 22.120423
+  },
+  {
+    "code": "273",
+    "name": "Kolari",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 67.284058,
+    "longitude": 24.093631
+  },
+  {
+    "code": "261",
+    "name": "Kittilä",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 67.78423,
+    "longitude": 25.058381
+  },
+  {
+    "code": "240",
+    "name": "Kemi",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 65.707968,
+    "longitude": 24.627201
+  },
+  {
+    "code": "241",
+    "name": "Keminmaa",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 65.843981,
+    "longitude": 24.763294
+  },
+  {
+    "code": "320",
+    "name": "Kemijärvi",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 66.666042,
+    "longitude": 27.428166
+  },
+  {
+    "code": "976",
+    "name": "Ylitornio",
+    "region_code": "19",
+    "region": "Lappi",
+    "latitude": 66.467928,
+    "longitude": 24.345577
+  },
+  {
+    "code": "941",
+    "name": "Vårdö",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.346677,
+    "longitude": 20.35785
+  },
+  {
+    "code": "318",
+    "name": "Kökar",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 59.931192,
+    "longitude": 20.929342
+  },
+  {
+    "code": "438",
+    "name": "Lumparland",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.100073,
+    "longitude": 20.253265
+  },
+  {
+    "code": "417",
+    "name": "Lemland",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.046743,
+    "longitude": 20.133531
+  },
+  {
+    "code": "295",
+    "name": "Kumlinge",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.265133,
+    "longitude": 20.802242
+  },
+  {
+    "code": "062",
+    "name": "Föglö",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.030154,
+    "longitude": 20.479349
+  },
+  {
+    "code": "065",
+    "name": "Geta",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.381266,
+    "longitude": 19.869816
+  },
+  {
+    "code": "060",
+    "name": "Finström",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.281193,
+    "longitude": 19.916016
+  },
+  {
+    "code": "035",
+    "name": "Brändö",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.499376,
+    "longitude": 21.079643
+  },
+  {
+    "code": "043",
+    "name": "Eckerö",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.221373,
+    "longitude": 19.599552
+  },
+  {
+    "code": "076",
+    "name": "Hammarland",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.207466,
+    "longitude": 19.747687
+  },
+  {
+    "code": "170",
+    "name": "Jomala",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.150008,
+    "longitude": 19.919163
+  },
+  {
+    "code": "478",
+    "name": "Maarianhamina - Mariehamn",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.116912,
+    "longitude": 19.934154
+  },
+  {
+    "code": "736",
+    "name": "Saltvik",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.324317,
+    "longitude": 20.0796
+  },
+  {
+    "code": "771",
+    "name": "Sund",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.251155,
+    "longitude": 20.160352
+  },
+  {
+    "code": "766",
+    "name": "Sottunga",
+    "region_code": "21",
+    "region": "Ahvenanmaa",
+    "latitude": 60.118983,
+    "longitude": 20.683432
+  }
+]
