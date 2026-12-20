@@ -1,0 +1,117 @@
+[
+    {
+        "id": "afe10a4cb56dbb7ad03c425bcc536b8c4ea794b5043d650556f77a9ff2da9b69",
+        "source": "Yle",
+        "title": "Tältä näyttää, kun koko kaupunginosa muuttuu joulukalenteriksi",
+        "summary": "Joulukalenteri-ikkunat ilahduttavat Tampereen Pispalassa jo kymmenettä kertaa. Tänä vuonna tontuilla on Linnan juhlat ja pukki saa apua eläimiltä.",
+        "url": "https://yle.fi/a/74-20262469?origin=rss",
+        "published_at": "2026-12-19T18:05:02Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Tampere",
+                "municipality_code": "837",
+                "region": "Pirkanmaa",
+                "region_code": "06",
+                "matched_text": "Tampereen",
+                "location_level": "municipality",
+                "latitude": 61.64929,
+                "longitude": 23.921902
+            }
+        ],
+        "primary_location": "Tampere",
+        "location_status": "identified"
+    },
+    {
+        "id": "6b05cd3938049391d0825c8c6381210468c12fd0adb299685f1bc1e13ba2864c",
+        "source": "Yle",
+        "title": "Ice Cage täyttää Suomen isoimmat areenat – kysyimme, mikä siinä viehättää",
+        "summary": "Lauantai-illan Ice Cage -kamppailutapahtuma Helsinki Areenalla on loppuunmyyty.",
+        "url": "https://yle.fi/a/74-20263295?origin=rss",
+        "published_at": "2026-12-19T17:15:03Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Helsinki",
+                "municipality_code": "091",
+                "region": "Uusimaa",
+                "region_code": "01",
+                "matched_text": "Helsinki",
+                "location_level": "municipality",
+                "latitude": 60.212184,
+                "longitude": 25.014733
+            }
+        ],
+        "primary_location": "Helsinki",
+        "location_status": "identified"
+    },
+    {
+        "id": "0408a9760b374ab6a95a252f105f4ebd98b6b1d1ebf3731eca4d38b01a9a86b8",
+        "source": "Yle",
+        "title": "Yksi kuoli liikenneonnettomuudessa Seinäjoella",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20263319?origin=rss",
+        "published_at": "2026-12-19T17:08:07Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Seinäjoki",
+                "municipality_code": "743",
+                "region": "Etelä-Pohjanmaa",
+                "region_code": "14",
+                "matched_text": "Seinäjoella",
+                "location_level": "municipality",
+                "latitude": 62.702552,
+                "longitude": 23.019217
+            }
+        ],
+        "primary_location": "Seinäjoki",
+        "location_status": "identified"
+    },
+    {
+        "id": "771886ac4db575c3b60e53a3d6755c02796d5ec2e06669d9fef6e8529513a35a",
+        "source": "Yle",
+        "title": "IL: Vartija kuollut Tampereella, lähti seuraamaan anastuksesta epäiltyä",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20263316?origin=rss",
+        "published_at": "2026-12-19T15:51:35Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Tampere",
+                "municipality_code": "837",
+                "region": "Pirkanmaa",
+                "region_code": "06",
+                "matched_text": "Tampereella",
+                "location_level": "municipality",
+                "latitude": 61.64929,
+                "longitude": 23.921902
+            }
+        ],
+        "primary_location": "Tampere",
+        "location_status": "identified"
+    },
+    {
+        "id": "7e615bd5eeb87919b6e6807c275785494a318914220c8c5388fea267ed7d72f6",
+        "source": "Yle",
+        "title": "Helsingin kaupunginvaltuutettu Anni Sinnemäki ehdolle eduskuntavaaleihin",
+        "summary": "Vihreiden entinen puheenjohtaja, entinen kansanedustaja ja Helsingin entinen apulaispormestari Anni Sinnemäki lähtee eduskuntavaaliehdokkaaksi.",
+        "url": "https://yle.fi/a/74-20263308?origin=rss",
+        "published_at": "2026-12-19T13:31:34Z",
+        "collected_at": "2026-12-19T20:37:09.502506Z",
+        "locations": [
+            {
+                "municipality": "Helsinki",
+                "municipality_code": "091",
+                "region": "Uusimaa",
+                "region_code": "01",
+                "matched_text": "Helsingin",
+                "location_level": "municipality",
+                "latitude": 60.212184,
+                "longitude": 25.014733
+            }
+        ],
+        "primary_location": "Helsinki",
+        "location_status": "identified"
+    }
+]
