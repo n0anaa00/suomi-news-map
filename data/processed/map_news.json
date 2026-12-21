@@ -113,5 +113,189 @@
         ],
         "primary_location": "Helsinki",
         "location_status": "identified"
+    },
+    {
+        "id": "c5b71c13e69ee1edbcced4f2502023d5e54f3a2d6fa923ec83a3b840950acb62",
+        "source": "Yle",
+        "title": "Helsinki ei halunnut Mantan joulutorin olevan liian täynnä – nyt yrittäjät ihmettelevät, missä asiakkaat ovat",
+        "summary": "Helsingin uudella Mantan joulutorilla on puolet vähemmän toimijoita kuin viime vuonna. Yrittäjät pelkäävät, että käteen jää vain tappio.",
+        "url": "https://yle.fi/a/74-20262529?origin=rss",
+        "published_at": "2026-12-21T15:15:27Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z",
+        "locations": [
+            {
+                "municipality": "Helsinki",
+                "municipality_code": "091",
+                "region": "Uusimaa",
+                "region_code": "01",
+                "matched_text": "Helsinki",
+                "location_level": "municipality",
+                "latitude": 60.212184,
+                "longitude": 25.014733
+            }
+        ],
+        "primary_location": "Helsinki",
+        "location_status": "identified"
+    },
+    {
+        "id": "8ea5edf96d3a3e2c576dc7c1ebcdaa49e58324eab811ef41eef7143a138f65c0",
+        "source": "Yle",
+        "title": "Poliisi lähti tutkimaan tappoa Kuopion Leväsellä, mutta nyt nelikkoa epäilläänkin ryöstöstä",
+        "summary": "Aiemmin taposta epäilty mies vapautui tutkintavankeudesta lokakuun lopussa. Polisii tutkii tapausta nyt ryöstönä.",
+        "url": "https://yle.fi/a/74-20263069?origin=rss",
+        "published_at": "2026-12-21T14:57:11Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z",
+        "locations": [
+            {
+                "municipality": "Kuopio",
+                "municipality_code": "297",
+                "region": "Pohjois-Savo",
+                "region_code": "11",
+                "matched_text": "Kuopion",
+                "location_level": "municipality",
+                "latitude": 63.011508,
+                "longitude": 28.17412
+            }
+        ],
+        "primary_location": "Kuopio",
+        "location_status": "identified"
+    },
+    {
+        "id": "e6d1ac90923140324fe9b5d2908826ae797308d9301c711d2820a4901c6d69ec",
+        "source": "Yle",
+        "title": "Jyväskylä pidättää seksuaalirikoksista tuomitun opettajan virasta – jo toinen vastaava tapaus lyhyen ajan sisällä",
+        "summary": "Kyseessä on ainakin neljäs tapaus tänä vuonna, kun Keski-Suomessa lasten ja nuorten parissa työskennellyt sai tuomion seksuaalirikoksista.",
+        "url": "https://yle.fi/a/74-20263434?origin=rss",
+        "published_at": "2026-12-21T14:10:13Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z",
+        "locations": [
+            {
+                "municipality": "Jyväskylä",
+                "municipality_code": "179",
+                "region": "Keski-Suomi",
+                "region_code": "13",
+                "matched_text": "Jyväskylä",
+                "location_level": "municipality",
+                "latitude": 62.139218,
+                "longitude": 25.836034
+            }
+        ],
+        "primary_location": "Jyväskylä",
+        "location_status": "identified"
+    },
+    {
+        "id": "c21f373ecef1c17b3d82f780eb4f085cf6764da8a9786bd9236ee67efe1c3681",
+        "source": "Yle",
+        "title": "Kokkolan kaupungin virantoimituksesta pidättämä rehtori on oma-aloitteisesti eronnut tehtävästään",
+        "summary": "Rehtorin työsuhde päättyy vuoden lopussa. Kaupunki ei kommentoi tapausta tarkemmin.",
+        "url": "https://yle.fi/a/74-20263523?origin=rss",
+        "published_at": "2026-12-21T14:03:16Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z",
+        "locations": [
+            {
+                "municipality": "Kokkola",
+                "municipality_code": "272",
+                "region": "Keski-Pohjanmaa",
+                "region_code": "16",
+                "matched_text": "Kokkolan",
+                "location_level": "municipality",
+                "latitude": 63.784884,
+                "longitude": 23.495416
+            }
+        ],
+        "primary_location": "Kokkola",
+        "location_status": "identified"
+    },
+    {
+        "id": "25494eec03517c7a7462414d635ab5743de4b26c2502d692f897647dbfb83480",
+        "source": "Yle",
+        "title": "Jyväskylän ammattikorkeakoulun ylin johto sai tuomiot työsyrjinnästä – estivät etätyöt vammaiselta työntekijältä",
+        "summary": "Keski-Suomen käräjäoikeus antoi neljälle ammattikorkeakoulun johtajalle sakkotuomion.",
+        "url": "https://yle.fi/a/74-20263524?origin=rss",
+        "published_at": "2026-12-21T13:58:32Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z",
+        "locations": [
+            {
+                "municipality": "Jyväskylä",
+                "municipality_code": "179",
+                "region": "Keski-Suomi",
+                "region_code": "13",
+                "matched_text": "Jyväskylän",
+                "location_level": "municipality",
+                "latitude": 62.139218,
+                "longitude": 25.836034
+            }
+        ],
+        "primary_location": "Jyväskylä",
+        "location_status": "identified"
+    },
+    {
+        "id": "5261b3c26032dd80bfed8da8cfc4fbca8e7c3a384e6329082f3a218f477f3ef4",
+        "source": "Yle",
+        "title": "Kotkan ja Haminan ratapihalakko voi edetä työtuomioistuimeen – ammattiyhdistys: ”Ei ole täysin lakia noudatettu”",
+        "summary": "VR Logistiikan ratapihatyöntekijöiden lakko alkoi varhain maanantaina 21. joulukuuta Kotkassa ja Haminassa. Syynä on työvuorosuunnittelun muutos.",
+        "url": "https://yle.fi/a/74-20263435?origin=rss",
+        "published_at": "2026-12-21T13:46:58Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z",
+        "locations": [
+            {
+                "municipality": "Kotka",
+                "municipality_code": "285",
+                "region": "Kymenlaakso",
+                "region_code": "08",
+                "matched_text": "Kotkan",
+                "location_level": "municipality",
+                "latitude": 60.562701,
+                "longitude": 26.889505
+            }
+        ],
+        "primary_location": "Kotka",
+        "location_status": "identified"
+    },
+    {
+        "id": "787e71eb70bd251c481269919b2e8d0ff19a7f914374638db146ff2cde38ada8",
+        "source": "Yle",
+        "title": "Opaskoira Ellen jäi auton alle Lahdessa – onnettomuudesta ei jäänyt sille pelkoja",
+        "summary": "Liikenneonnettomuudet ovat opaskoirille harvinaisia, mutta vaaratilanteita sattuu usein.",
+        "url": "https://yle.fi/a/74-20263454?origin=rss",
+        "published_at": "2026-12-21T13:00:06Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z",
+        "locations": [
+            {
+                "municipality": "Lahti",
+                "municipality_code": "398",
+                "region": "Päijät-Häme",
+                "region_code": "07",
+                "matched_text": "Lahdessa",
+                "location_level": "municipality",
+                "latitude": 60.991742,
+                "longitude": 25.831405
+            }
+        ],
+        "primary_location": "Lahti",
+        "location_status": "identified"
+    },
+    {
+        "id": "9b67bc0384170c9d808127215ff68f889a8818cdcfdd0cc3192b17327b8ea6b5",
+        "source": "Yle",
+        "title": "Porin Ässien kannatusryhmä tyrmistynyt uudesta liigasuunnitelmasta: ”Voisiko faneiltakin kysyä joskus jotain?”",
+        "summary": "Kuusi liigajoukkuetta suunnittelee irtiottoa SM-liigasta. Porin Ässiä tai Rauman Lukkoa ei ole kutsuttu mukaan.",
+        "url": "https://yle.fi/a/74-20263510?origin=rss",
+        "published_at": "2026-12-21T12:57:44Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z",
+        "locations": [
+            {
+                "municipality": "Pori",
+                "municipality_code": "609",
+                "region": "Satakunta",
+                "region_code": "04",
+                "matched_text": "Porin",
+                "location_level": "municipality",
+                "latitude": 61.576922,
+                "longitude": 22.104077
+            }
+        ],
+        "primary_location": "Pori",
+        "location_status": "identified"
     }
 ]

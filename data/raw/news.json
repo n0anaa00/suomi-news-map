@@ -187,5 +187,221 @@
         "url": "https://yle.fi/a/74-20263327?origin=rss",
         "published_at": "2026-12-19T22:21:22Z",
         "collected_at": "2026-12-19T23:44:30.793053Z"
+    },
+    {
+        "id": "c5b71c13e69ee1edbcced4f2502023d5e54f3a2d6fa923ec83a3b840950acb62",
+        "source": "Yle",
+        "title": "Helsinki ei halunnut Mantan joulutorin olevan liian täynnä – nyt yrittäjät ihmettelevät, missä asiakkaat ovat",
+        "summary": "Helsingin uudella Mantan joulutorilla on puolet vähemmän toimijoita kuin viime vuonna. Yrittäjät pelkäävät, että käteen jää vain tappio.",
+        "url": "https://yle.fi/a/74-20262529?origin=rss",
+        "published_at": "2026-12-21T15:15:27Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "8ea5edf96d3a3e2c576dc7c1ebcdaa49e58324eab811ef41eef7143a138f65c0",
+        "source": "Yle",
+        "title": "Poliisi lähti tutkimaan tappoa Kuopion Leväsellä, mutta nyt nelikkoa epäilläänkin ryöstöstä",
+        "summary": "Aiemmin taposta epäilty mies vapautui tutkintavankeudesta lokakuun lopussa. Polisii tutkii tapausta nyt ryöstönä.",
+        "url": "https://yle.fi/a/74-20263069?origin=rss",
+        "published_at": "2026-12-21T14:57:11Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "ce1e4dfb01836f878839badbf8d875727d1f02272cece238fa82dbe0c48054af",
+        "source": "Yle",
+        "title": "Analyysi: Israel sai salonkikelpoisemman hallituksen, ja se näyttää riittävän EU:lle",
+        "summary": "Isossa kuvassa Israelin kansainvälisen oikeuden vastaiset toimet sen miehittämillä palestiinalaisalueilla jatkuvat, kirjoittaa ulkomaantoimittaja Vilma Romsi.",
+        "url": "https://yle.fi/a/74-20263034?origin=rss",
+        "published_at": "2026-12-21T14:49:48Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "76fad92a04f7efba4e061554fb65157158eb0fa92010d281c9af8763ea778a29",
+        "source": "Yle",
+        "title": "Pohde lopetti terveyssosiaalityön kolme vuotta sitten – haavoittuvassa asemassa olevien avun saanti on vaarantunut",
+        "summary": "Nykyinen malli ei toimi, arvioi tarkastuslautakunta. Pohjois-Pohjanmaan hyvinvointialueen aluevaltuusto keskusteli vilkkaasti lautakunnan raportista.",
+        "url": "https://yle.fi/a/74-20262643?origin=rss",
+        "published_at": "2026-12-21T14:43:25Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "3dcb010a0c89853f6d802c3b395ad55e111fc548502478bd006f5d9d7ac1398d",
+        "source": "Yle",
+        "title": "Tim Wagner kasvoi keskellä Audin menestystä, mutta sitten kaikki muuttui",
+        "summary": "Saksan autoteollisuus tarjosi työntekijöille lupauksen hyvästä elämästä sukupolvien ajan. Tim Wagner pelkää, että hänen sukupolvensa todistaa alasajoa.",
+        "url": "https://yle.fi/a/74-20262256?origin=rss",
+        "published_at": "2026-12-21T14:31:31Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "e6d1ac90923140324fe9b5d2908826ae797308d9301c711d2820a4901c6d69ec",
+        "source": "Yle",
+        "title": "Jyväskylä pidättää seksuaalirikoksista tuomitun opettajan virasta – jo toinen vastaava tapaus lyhyen ajan sisällä",
+        "summary": "Kyseessä on ainakin neljäs tapaus tänä vuonna, kun Keski-Suomessa lasten ja nuorten parissa työskennellyt sai tuomion seksuaalirikoksista.",
+        "url": "https://yle.fi/a/74-20263434?origin=rss",
+        "published_at": "2026-12-21T14:10:13Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "9f3cd83abfdf0525b6e8c5c74f7e5c9bf573222ff698b549853fd513b431d8ad",
+        "source": "Yle",
+        "title": "Sudanissa kultakaivoksen sortumassa kuoli yli 30 ihmistä",
+        "summary": "Sudan on yksi Afrikan suurimmista kullantuottajista.",
+        "url": "https://yle.fi/a/74-20263535?origin=rss",
+        "published_at": "2026-12-21T14:06:37Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "e5f175cd6ea01503e84ed8263e8016237d54098a71db86551db0d7bb7df33b49",
+        "source": "Yle",
+        "title": "Kajaanilaisessa vammaisten asumisyksikössä ilmeni vakavia ongelmia: näin asiaan on puututtu",
+        "summary": "Palveluasumisyksikössä ilmeni aiemmin vakavia ongelmia kehitysvammaisten kohtelussa. Tapauksesta on myös käynnissä oikeusjuttu.",
+        "url": "https://yle.fi/a/74-20263431?origin=rss",
+        "published_at": "2026-12-21T14:05:24Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "c21f373ecef1c17b3d82f780eb4f085cf6764da8a9786bd9236ee67efe1c3681",
+        "source": "Yle",
+        "title": "Kokkolan kaupungin virantoimituksesta pidättämä rehtori on oma-aloitteisesti eronnut tehtävästään",
+        "summary": "Rehtorin työsuhde päättyy vuoden lopussa. Kaupunki ei kommentoi tapausta tarkemmin.",
+        "url": "https://yle.fi/a/74-20263523?origin=rss",
+        "published_at": "2026-12-21T14:03:16Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "25494eec03517c7a7462414d635ab5743de4b26c2502d692f897647dbfb83480",
+        "source": "Yle",
+        "title": "Jyväskylän ammattikorkeakoulun ylin johto sai tuomiot työsyrjinnästä – estivät etätyöt vammaiselta työntekijältä",
+        "summary": "Keski-Suomen käräjäoikeus antoi neljälle ammattikorkeakoulun johtajalle sakkotuomion.",
+        "url": "https://yle.fi/a/74-20263524?origin=rss",
+        "published_at": "2026-12-21T13:58:32Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "5261b3c26032dd80bfed8da8cfc4fbca8e7c3a384e6329082f3a218f477f3ef4",
+        "source": "Yle",
+        "title": "Kotkan ja Haminan ratapihalakko voi edetä työtuomioistuimeen – ammattiyhdistys: ”Ei ole täysin lakia noudatettu”",
+        "summary": "VR Logistiikan ratapihatyöntekijöiden lakko alkoi varhain maanantaina 21. joulukuuta Kotkassa ja Haminassa. Syynä on työvuorosuunnittelun muutos.",
+        "url": "https://yle.fi/a/74-20263435?origin=rss",
+        "published_at": "2026-12-21T13:46:58Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "69e7cfb79a5ac706c3ec4ebfb2b037627afda2219084f352e9d174780ddc4ff7",
+        "source": "Yle",
+        "title": "Vähävaraisten lasten lahjatoiveet herättivät paheksuntaa: ”Miten kehdataan toivoa tällaista?”",
+        "summary": "Hyväntekeväisyysyhdistys Hopen toivepuissa on ollut useiden satojen eurojen toiveita. Kalliiden lahjojen osuus toiveista on kuitenkin pieni.",
+        "url": "https://yle.fi/a/74-20262295?origin=rss",
+        "published_at": "2026-12-21T13:30:10Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "4b25e1e14df1f145bda71c2c38c05705d223652da2fb0c87a8fecb5369a3c793",
+        "source": "Yle",
+        "title": "Alien- ja Terminator-elokuvien tähti Lance James Henriksen on kuollut 86-vuotiaana",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20263529?origin=rss",
+        "published_at": "2026-12-21T13:26:09Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "802e3d7d7562e49db9e7e77deaf7b08167f645324a07623fe4c820c8376ff359",
+        "source": "Yle",
+        "title": "Patria mukaan toimittamaan jalkaväen taisteluajoneuvoja Puolustusvoimille",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20263526?origin=rss",
+        "published_at": "2026-12-21T13:15:19Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "49365012f47aa470e8b7a804c2ab8c397c52ad86c5ebde71f40d39030aab8586",
+        "source": "Yle",
+        "title": "Opiskeleeko lapsesi suomea toisena kielenä eli S2-opetuksessa? Kerro kokemuksistasi",
+        "summary": "Millaisia kokemuksia perheillä on suomi toisena kielenä -opetuksesta? Kerro meille! Haluamme kuulla asiassa nyt vanhempia.",
+        "url": "https://yle.fi/a/74-20263250?origin=rss",
+        "published_at": "2026-12-21T13:15:02Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "eb25e4fad1880281b578c5110c07d414d55128d7320dc49f75c0f8c7cf7d8f00",
+        "source": "Yle",
+        "title": "Kirurgisten aborttien hinnat eriytyvät eri puolilla Suomea – tutkijan mukaan asia on arvokysymys",
+        "summary": "Yli puolet hyvinvointialueista on säätänyt marras-joulukuun aikana kirurgiset abortit maksuttomiksi syystä riippumatta.",
+        "url": "https://yle.fi/a/74-20262680?origin=rss",
+        "published_at": "2026-12-21T13:03:28Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "fe6d05cff1c494f8575a3aba448cef7abf727a7685f03a4bb74722a649471a34",
+        "source": "Yle",
+        "title": "EU on huolissaan tiedoista, joiden mukaan Venäjä olisi Serbian räjähdyksen takana",
+        "summary": "Euroopan unionin rikosoikeudellisen yhteistyön viraston tutkijat vierailivat maanantaina Belgradissa.",
+        "url": "https://yle.fi/a/74-20263522?origin=rss",
+        "published_at": "2026-12-21T13:02:00Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "787e71eb70bd251c481269919b2e8d0ff19a7f914374638db146ff2cde38ada8",
+        "source": "Yle",
+        "title": "Opaskoira Ellen jäi auton alle Lahdessa – onnettomuudesta ei jäänyt sille pelkoja",
+        "summary": "Liikenneonnettomuudet ovat opaskoirille harvinaisia, mutta vaaratilanteita sattuu usein.",
+        "url": "https://yle.fi/a/74-20263454?origin=rss",
+        "published_at": "2026-12-21T13:00:06Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "9b67bc0384170c9d808127215ff68f889a8818cdcfdd0cc3192b17327b8ea6b5",
+        "source": "Yle",
+        "title": "Porin Ässien kannatusryhmä tyrmistynyt uudesta liigasuunnitelmasta: ”Voisiko faneiltakin kysyä joskus jotain?”",
+        "summary": "Kuusi liigajoukkuetta suunnittelee irtiottoa SM-liigasta. Porin Ässiä tai Rauman Lukkoa ei ole kutsuttu mukaan.",
+        "url": "https://yle.fi/a/74-20263510?origin=rss",
+        "published_at": "2026-12-21T12:57:44Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "9ce5eb1130d18119642487547e6c07e0a92580edf643abfded6e2f830c1fc646",
+        "source": "Yle",
+        "title": "Grönlannin pääministeri valmistautui jopa Maduron kohtaloon Trumpin uhkailujen tykityksessä",
+        "summary": "Pääministeri Jens-Frederik Nielsen ounasteli, että Yhdysvallat saattaa siepata hänet Venezuelan entisen johtajan tapaan.",
+        "url": "https://yle.fi/a/74-20263518?origin=rss",
+        "published_at": "2026-12-21T12:55:38Z",
+        "collected_at": "2026-12-21T15:16:59.802891Z"
+    },
+    {
+        "id": "bfe7498bf0fdd9ccb6fdb6369b252910b23c9d2c1cc99751ce7f20e080896d94",
+        "source": "Yle",
+        "title": "Kirill Rinne osallistui Putinin palatsien sisustamiseen – nyt hän auttaa Ukrainaa torjumaan Venäjän hyökkäystä",
+        "summary": "Rinne kritisoi Suomen viranomaisia riittämättömästä tuesta Ukrainaa puolustaville suomalaisille vapaaehtoisille.",
+        "url": "https://yle.fi/a/74-20262936?origin=rss",
+        "published_at": "2026-12-21T16:10:20Z",
+        "collected_at": "2026-12-21T16:14:23.254464Z"
+    },
+    {
+        "id": "c4063260f7a9abded21970c54c3cbf3e660d25b73c30dc530df066f34c0ee2ee",
+        "source": "Yle",
+        "title": "Krimin silta vaurioitui pahoin – tutkija: ”Krim kaatuu ennemmin tai myöhemmin”",
+        "summary": "Yle haastatteli kahta Krimin tilannetta seuraavaa ukrainalaista asiantuntijaa. Heidän mukaansa Krim on menettämässä sotilaallista merkitystään.",
+        "url": "https://yle.fi/a/74-20263547?origin=rss",
+        "published_at": "2026-12-21T16:01:23Z",
+        "collected_at": "2026-12-21T16:14:23.254464Z"
+    },
+    {
+        "id": "342869d3014cf659f9c0d67443f1b7a6762a1864db4c8682017ed07a1589c822",
+        "source": "Yle",
+        "title": "Iran kuristetaan hitaasti hengiltä, kertoo SVT:n kuvausryhmä Ylelle Hormuzinsalmelta",
+        "summary": "SVT:n kuvausryhmä pääsi Iranin sodan polttopisteeksi päätyneelle salmelle.",
+        "url": "https://yle.fi/a/74-20263397?origin=rss",
+        "published_at": "2026-12-21T15:32:10Z",
+        "collected_at": "2026-12-21T16:14:23.254464Z"
+    },
+    {
+        "id": "af7d00da7a63d7693c1a02478b525d19cdc913a78504360fa47820cedf81c890",
+        "source": "Yle",
+        "title": "Britanniassa aviomies sai elinkautisen vaimonsa huumaamisesta ja hyväksikäytöstä",
+        "summary": "Tuomari määräsi miehelle elinkautisen vankeusrangaistuksen.",
+        "url": "https://yle.fi/a/74-20263551?origin=rss",
+        "published_at": "2026-12-21T15:27:32Z",
+        "collected_at": "2026-12-21T16:14:23.254464Z"
     }
 ]
