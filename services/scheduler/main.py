@@ -1,6 +1,7 @@
 
 import argparse
 import logging
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -9,6 +10,7 @@ from apscheduler.schedulers.blocking import BlockingScheduler
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
 PIPELINE_STEPS = [
     "services.collector.main",
     "services.processor.main",
@@ -44,26 +46,36 @@ def run_pipeline():
 
         logger.info("Completed: %s", step)
 
-
     logger.info("=" * 50)
     logger.info("NEWS PIPELINE COMPLETED SUCCESSFULLY")
     logger.info("=" * 50)
+
+    # Signal that the first successful pipeline execution is complete.
+    ready_file = os.getenv("PIPELINE_READY_FILE")
+
+    if ready_file:
+        Path(ready_file).touch()
 
 
 def main():
     parser = argparse.ArgumentParser(
         description="Suomi News Map scheduler"
     )
+
     parser.add_argument(
         "--once",
         action="store_true",
         help="Run the pipeline once and exit.",
     )
+
     args = parser.parse_args()
 
     if args.once:
         run_pipeline()
         return
+
+    # First execution must succeed before the scheduler becomes ready.
+    run_pipeline()
 
     scheduler = BlockingScheduler(timezone="Europe/Helsinki")
 
@@ -80,15 +92,6 @@ def main():
         "Scheduler started. Update interval: %s minutes.",
         UPDATE_INTERVAL_MINUTES,
     )
-
-    # Run immediately when the scheduler starts.
-    try:
-        run_pipeline()
-    except subprocess.CalledProcessError:
-        logger.exception("Initial pipeline execution failed.")
-
-    logger.info("Next scheduled execution will run in %s minutes.",
-                UPDATE_INTERVAL_MINUTES)
 
     try:
         scheduler.start()

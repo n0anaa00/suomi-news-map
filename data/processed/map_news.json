@@ -297,5 +297,28 @@
         ],
         "primary_location": "Pori",
         "location_status": "identified"
+    },
+    {
+        "id": "818511e1a04030e981a8f15bc0480e8dbca6fe8738ae1e3e121f889e4dd0cfe7",
+        "source": "Yle",
+        "title": "Rovaniemen joulusesongissa sataset ovat turisteille pennosia, eikä paikallisia juuri näy",
+        "summary": "Rovaniemen katuja täyttävät joulusesonkina matkailijat, eikä paikallisia juuri näy.",
+        "url": "https://yle.fi/a/74-20263090?origin=rss",
+        "published_at": "2026-12-26T08:30:35Z",
+        "collected_at": "2026-12-26T15:44:12.165050Z",
+        "locations": [
+            {
+                "municipality": "Rovaniemi",
+                "municipality_code": "698",
+                "region": "Lappi",
+                "region_code": "19",
+                "matched_text": "Rovaniemen",
+                "location_level": "municipality",
+                "latitude": 66.666808,
+                "longitude": 25.845319
+            }
+        ],
+        "primary_location": "Rovaniemi",
+        "location_status": "identified"
     }
 ]

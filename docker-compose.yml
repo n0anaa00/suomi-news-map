@@ -1,41 +1,27 @@
 
 services:
 
-  collector:
+  scheduler:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: suomi-news-collector
-    command: python -m services.collector.main
+    container_name: suomi-news-scheduler
+    command: python -m services.scheduler.main
+    environment:
+      PIPELINE_READY_FILE: /tmp/pipeline-ready
     volumes:
       - ./data:/app/data
-    restart: "no"
-
-  processor:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    container_name: suomi-news-processor
-    command: python -m services.processor.main
-    volumes:
-      - ./data:/app/data
-    depends_on:
-      collector:
-        condition: service_completed_successfully
-    restart: "no"
-
-  map-filter:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    container_name: suomi-news-map-filter
-    command: python -m services.processor.map_filter
-    volumes:
-      - ./data:/app/data
-    depends_on:
-      processor:
-        condition: service_completed_successfully
-    restart: "no"
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "from pathlib import Path; raise SystemExit(0 if Path('/tmp/pipeline-ready').exists() else 1)"
+      interval: 5s
+      timeout: 3s
+      retries: 60
+      start_period: 5s
 
   api:
     build:
@@ -48,6 +34,6 @@ services:
     volumes:
       - ./data:/app/data
     depends_on:
-      map-filter:
-        condition: service_completed_successfully
+      scheduler:
+        condition: service_healthy
     restart: unless-stopped
