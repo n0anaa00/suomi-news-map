@@ -1,0 +1,124 @@
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+}
+
+.app-header {
+  min-height: 82px;
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  z-index: 1000;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #0f172a;
+}
+
+.app-header p {
+  margin: 5px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.header-stats {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.map-section {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+
+.news-map {
+  width: 100%;
+  height: calc(100vh - 82px);
+  min-height: 500px;
+  background: #e2e8f0;
+}
+
+.status-message {
+  padding: 40px;
+  text-align: center;
+  color: #334155;
+}
+
+.status-message.error {
+  color: #b91c1c;
+}
+
+.municipality-popup h2 {
+  margin: 0 0 5px;
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.news-count {
+  margin: 0 0 12px;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.popup-news {
+  padding: 12px 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.popup-news h3 {
+  margin: 0 0 7px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #0f172a;
+}
+
+.popup-news p {
+  margin: 0 0 9px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.popup-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.popup-news a {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.popup-news a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    padding: 14px 16px;
+  }
+
+  .app-header h1 {
+    font-size: 20px;
+  }
+
+  .news-map {
+    height: calc(100vh - 82px);
+  }
+}
