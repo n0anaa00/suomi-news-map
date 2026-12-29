@@ -320,5 +320,74 @@
         ],
         "primary_location": "Rovaniemi",
         "location_status": "identified"
+    },
+    {
+        "id": "51247d5d8621071f271101e081ce7fced1600a19f8d63c7413667c9b1b2b035a",
+        "source": "Yle",
+        "title": "Jäikö mässäily päälle jouluna? Näiden kuvien katselu voi viedä herkkuhimon",
+        "summary": "Herkkuvideot voivat ohjata terveellisempiin ruokavalintoihin, osoittaa Turun yliopiston tutkimus.",
+        "url": "https://yle.fi/a/74-20261215?origin=rss",
+        "published_at": "2026-12-29T12:00:35Z",
+        "collected_at": "2026-12-29T14:42:22.319267Z",
+        "locations": [
+            {
+                "municipality": "Turku",
+                "municipality_code": "853",
+                "region": "Varsinais-Suomi",
+                "region_code": "02",
+                "matched_text": "Turun",
+                "location_level": "municipality",
+                "latitude": 60.575559,
+                "longitude": 22.3702
+            }
+        ],
+        "primary_location": "Turku",
+        "location_status": "identified"
+    },
+    {
+        "id": "57f8cdf34c3c9d99ebd8f76dc0191a7e1925475abbde4bfedf26dab6ee215c50",
+        "source": "Yle",
+        "title": "Väärennettyjä seteleitä löytynyt Hämeenlinnassa 600 euron edestä – poliisille tehty useita rikosilmoituksia",
+        "summary": "Väärennetyillä seteleillä on maksettu esimerkiksi kotiin toimitetuista tavaroista ja palveluista.",
+        "url": "https://yle.fi/a/74-20264220?origin=rss",
+        "published_at": "2026-12-29T11:42:47Z",
+        "collected_at": "2026-12-29T14:42:22.319267Z",
+        "locations": [
+            {
+                "municipality": "Hämeenlinna",
+                "municipality_code": "109",
+                "region": "Kanta-Häme",
+                "region_code": "05",
+                "matched_text": "Hämeenlinnassa",
+                "location_level": "municipality",
+                "latitude": 61.051873,
+                "longitude": 24.8208
+            }
+        ],
+        "primary_location": "Hämeenlinna",
+        "location_status": "identified"
+    },
+    {
+        "id": "ec47cf59eec6be7f3185fe6a1a3f4034b6819b76d82406cc5fb39c4e1f219c40",
+        "source": "Yle",
+        "title": "Lumi sulaa nyt silmissä – Mikkelissä laskettelukausi kesti kolme päivää ennen keskeytystä",
+        "summary": "Lauha joulukuu keskeytti laskettelukauden Mikkelissä toistaiseksi. Suomen Hiihtokeskusyhdistyksestä kerrotaan, että samaa harkitaan muuallakin.",
+        "url": "https://yle.fi/a/74-20264287?origin=rss",
+        "published_at": "2026-12-29T14:46:17Z",
+        "collected_at": "2026-12-29T15:12:25.690335Z",
+        "locations": [
+            {
+                "municipality": "Mikkeli",
+                "municipality_code": "491",
+                "region": "Etelä-Savo",
+                "region_code": "10",
+                "matched_text": "Mikkelissä",
+                "location_level": "municipality",
+                "latitude": 61.718877,
+                "longitude": 27.27526
+            }
+        ],
+        "primary_location": "Mikkeli",
+        "location_status": "identified"
     }
 ]
