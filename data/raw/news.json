@@ -862,5 +862,185 @@
         "url": "https://yle.fi/a/74-20264287?origin=rss",
         "published_at": "2026-12-29T14:46:17Z",
         "collected_at": "2026-12-29T15:12:25.690335Z"
+    },
+    {
+        "id": "463be103be86390f497bd147960221dd3ef32200a97194f6f0d3bc3f68fcd49d",
+        "source": "Yle",
+        "title": "Kiinan Xi kehui kolmen johtajan taannoista tapaamista vakautta lisäävänä",
+        "summary": "Kiinan presidentti Xi Jinping pitää taannoista kolmenvälistä tapaamista Yhdysvaltain ja Venäjän presidenttien kanssa vakautta edistävänä.",
+        "url": "https://yle.fi/a/74-20264684?origin=rss",
+        "published_at": "2026-12-31T13:49:09Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "dc383677be7905f546c4038fbbdf7d9884fd0d21b69860a1044e14273510aca8",
+        "source": "Yle",
+        "title": "Alkoholilaki muuttuu, ja varkautelaisen kylän hybridi-Sale saa olla jälleen auki myös itsepalveluna",
+        "summary": "Osuuskauppa keskeytti itsepalvelun keväällä korkeimman hallinto-oikeuden antaman päätöksen jälkeen. Itsepalveluajat palautetaan tammikuun alussa.",
+        "url": "https://yle.fi/a/74-20264596?origin=rss",
+        "published_at": "2026-12-31T13:37:59Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "cbc826e475b8d49b86241a5bea9f713a6d243a13f288ee20b85c095342bfc51b",
+        "source": "Yle",
+        "title": "Tunnettujen Imatran koskinäytösten tulevaisuus on epävarma – syynä kalojen hyvinvointi",
+        "summary": "Kaupunginjohtajan mukaan on epäselvää, voidaanko koskinäytöksiä järjestää tulevaisuudessa. Syynä on kaloille mahdollisesti tehtävä lisääntymisalue.",
+        "url": "https://yle.fi/a/74-20263749?origin=rss",
+        "published_at": "2026-12-31T13:33:39Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "1195f6dc64629fc2f5dc1c3b19f2c79be33a5c9435254dbdb7e6ef49b0ec47f6",
+        "source": "Yle",
+        "title": "Nainen kuoli ja toinen loukkaantui yksityisasunnossa Karkkilassa – poliisi epäilee tappoa",
+        "summary": "Poliisi tavoitti asunnolta verisen miehen sekä loukkaantuneen naisen. Talosta löytyi myös kolmas, kuollut henkilö.",
+        "url": "https://yle.fi/a/74-20264682?origin=rss",
+        "published_at": "2026-12-31T13:30:11Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "5ed7e757a50d1cd964450975598daea397095748c0d354ccda1187d73adfa4e0",
+        "source": "Yle",
+        "title": "Unkarissa järjetön viharikos – mies ampui naapurinsa pienen tytön hengiltä",
+        "summary": "Ampuja oli tekoa edeltävänä päivänä julkaissut rasistisia uhkauksia sosiaalisessa mediassa.",
+        "url": "https://yle.fi/a/74-20264680?origin=rss",
+        "published_at": "2026-12-31T13:28:01Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "53058f63cf4390dbf657d9b8a82311999b9405488a61f07eb4ce19b4df2e1412",
+        "source": "Yle",
+        "title": "Guccin tuotteita hävitettiin yli 74 miljoonan edestä viime vuonna",
+        "summary": "EU:n vaatimasta raportista selviää, että Guccin omistama Kering lähetti hävitettäväksi 157 000 myymättä jäänyttä tai vahingoittunutta luksustuotetta.",
+        "url": "https://yle.fi/a/74-20264678?origin=rss",
+        "published_at": "2026-12-31T13:18:44Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "8e5f6e85630e8537b2e780109ab20da94465812c5e2391e3bc215cff8d6049fd",
+        "source": "Yle",
+        "title": "Kotiseutuyhdistys esittää Niinisalon sotilaskodin suojelua – Museovirasto on jo puoltanut purkamista",
+        "summary": "Niinisalon sotilaskoti on tarkoitus purkaa uuden valmistuttua vuoden 2027 lopulla. Kankaanpää Seura haluaa suojella 30-luvulla rakennetun sotilaskodin.",
+        "url": "https://yle.fi/a/74-20264107?origin=rss",
+        "published_at": "2026-12-31T12:57:39Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "88c6ed689cbf4b0e71b4ef7881236fda20478140dbcb3393c901a1ed9eefd95f",
+        "source": "Yle",
+        "title": "Hazi Cinar on asunut Suomessa lähes 30 vuotta – nyt sukulaiset kyselevät, pitäisikö hänen palata Turkkiin turvaan",
+        "summary": "Pyhäjärvellä alas ammuttu venäläinen risteilyohjus muutti hetkessä Hazi Cinarin läheisten käsityksen Suomesta maailman turvallisimpana maana.",
+        "url": "https://yle.fi/a/74-20264511?origin=rss",
+        "published_at": "2026-12-31T12:57:20Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "22b0fe0348fcea71058eabd383810badba71ebcd17dfd85be68d6b13d95af290",
+        "source": "Yle",
+        "title": "Ukraina ja Baltian maat boikotoivat Wienin konserttia – Yle ei muuta päätöstään",
+        "summary": "Ukrainan ja Baltian yleisradioyhtiöt osoittavat boikotillaan solidaarisuutta Ukrainalle.",
+        "url": "https://yle.fi/a/74-20264612?origin=rss",
+        "published_at": "2026-12-31T12:32:44Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "fd453fab144eb90ce2d1ae0bcb0f441f1bb441451375ce3f3bcf23963e6972bb",
+        "source": "Yle",
+        "title": "Poliisi epäilee tappoa Vantaan Havukoskella – uhri ja epäilty olivat samassa seurueessa",
+        "summary": "Vantaan Havukoskella tapahtui torstaina epäilty tappo, poliisi tiedottaa.",
+        "url": "https://yle.fi/a/74-20264666?origin=rss",
+        "published_at": "2026-12-31T12:15:40Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "64af708ebca5f19732c572cd2cabb8f01579f3b737ae65728d2734ca2e9419ad",
+        "source": "Yle",
+        "title": "Häkkänen ehdotuksesta siirtää vastuuta vaaratiedottamisesta Ilmavoimille: ”Akuutissa tilanteessa on kädet täynnä töitä”",
+        "summary": "Puolustusministeri Antti Häkkäsen mukaan puolustusvoimien pääsy Fi-Alert-järjestelmään vaatisi uutta työnjakoa sisäministeriön ja puolustusvoimien välillä.",
+        "url": "https://yle.fi/a/74-20264590?origin=rss",
+        "published_at": "2026-12-31T12:13:48Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "f97ba489c3993d0048ccc977b30cceebae5bd8432d702a180ddfbb9ce475d32d",
+        "source": "Yle",
+        "title": "Suomen puolustus laajenee avaruuteen asti – Ilmavoimien väistyvä komentaja kertoo, mitä se tarkoittaa",
+        "summary": "Ilmavoimien komentaja Timo Herranen siirtyy Puolustusvoimien sotatalouspäälliköksi. Hän sanoo, että puolustuksen yksi tulevaisuuden painopisteistä on avaruus.",
+        "url": "https://yle.fi/a/74-20263128?origin=rss",
+        "published_at": "2026-12-31T12:07:15Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "a77b28aab1a541ba4ec2eab412ce9886b2090a22c4730cf7df18342868b28e93",
+        "source": "Yle",
+        "title": "Pohjanmaan Uudessakaarlepyyssä vakava liikenneonnettomuus – valtatie poikki useita tunteja",
+        "summary": "Pelastuslaitoksen mukaan Uudessakaarlepyyssä iltapäivällä sattuneessa liikenneonnettomuudessa on sattunut henkilövahinkoja.",
+        "url": "https://yle.fi/a/74-20264663?origin=rss",
+        "published_at": "2026-12-31T11:58:55Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "9960e77fce4fe0747bdbdb63e02e1fab8025f44e4cc67bb052080de35d3e1f49",
+        "source": "Yle",
+        "title": "Alkoholivarkaat murtautuivat kuopiolaiseen lähiöravintolaan kahdesti – jäivät jouluyön murron jälkeen kiinni metsästä",
+        "summary": "Lähiöravintolaan murtautuneet veivät mukanaan alkoholia. He jäivät toisen murron jälkeen kiinni.",
+        "url": "https://yle.fi/a/74-20264640?origin=rss",
+        "published_at": "2026-12-31T11:51:10Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "0b66970a004b7413d32f7982a53dc073608b841859ffce606ba9e5fae4939feb",
+        "source": "Yle",
+        "title": "Sveitsissä muistetaan vuoden takaisen tuhoisan ravintolapalon uhreja",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20264662?origin=rss",
+        "published_at": "2026-12-31T11:42:13Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "cfb04365c4ce21ce7a844b94a22b2b514b922dca15125c91f1bb007cf61fb406",
+        "source": "Yle",
+        "title": "Kiinan Xi viittasi uudenvuodenpuheessaan chinamaxxing-ilmiöön ja puhui Taiwanista hillitysti",
+        "summary": "Kiinan presidentti Xi sanoi, että taiwanilaisten pitäisi edistää rauhanomaista kehitystä Taiwaninsalmella.",
+        "url": "https://yle.fi/a/74-20264611?origin=rss",
+        "published_at": "2026-12-31T11:41:17Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "6229a84f93316c4fa2e7a3738a45656c2d73d13442275157c2563cbbbf0a4ab2",
+        "source": "Yle",
+        "title": "Ylen chatissa keskusteltiin vuoden vaihtumisesta ja juhlasuunnitelmista",
+        "summary": "Kysyimme muun muassa, että aiotko juhlia vai nukutko vuoden vaihtumisen yli.",
+        "url": "https://yle.fi/a/74-20264659?origin=rss",
+        "published_at": "2026-12-31T11:27:52Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "91322f8803f0dca56367c521bc9e4ea69b510038dfdc6ea04f4901d41829498e",
+        "source": "Yle",
+        "title": "Asiantuntija ihmettelee, miksi Putinin tekoja pidetään Suomessa usein nerokkaana suunnitelmana: ”Ei ole kaikkivoipa”",
+        "summary": "Turvallisuuspoliittinen asiantuntija Pasi Eronen Watt arvioi, että uhkien paisuttelu voi turruttaa. Pelon lietsonnasta hyötyvät eniten ulkomaiset somejätit, mutta myös Venäjä.",
+        "url": "https://yle.fi/a/74-20264610?origin=rss",
+        "published_at": "2026-12-31T11:08:49Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "d25ec1cbe869a772dcea46c12c5d70759e1da7f48981033af5113c3fee033986",
+        "source": "Yle",
+        "title": "Vuosi on vaihtunut jo osassa maailmaa – Uudessa Seelannissa ja Australiassa näyttävät ilotulitukset",
+        "summary": "Vuosi 2027 on jo käynnistynyt Kiribatin saarivaltioon kuuluvalla Kiritimatin saarella Tyynellä valtamerellä.",
+        "url": "https://yle.fi/a/74-20264617?origin=rss",
+        "published_at": "2026-12-31T10:45:35Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "6548894d5b0f1d0d1844e76fb309bd1aaff1cb83b30ebcb3b214df849931c460",
+        "source": "Yle",
+        "title": "Ilmatieteen laitos: Maalis-joulukuu oli Suomessa ennätyslämmin",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20264642?origin=rss",
+        "published_at": "2026-12-31T10:36:13Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z"
     }
 ]

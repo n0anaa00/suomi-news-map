@@ -389,5 +389,51 @@
         ],
         "primary_location": "Mikkeli",
         "location_status": "identified"
+    },
+    {
+        "id": "8e5f6e85630e8537b2e780109ab20da94465812c5e2391e3bc215cff8d6049fd",
+        "source": "Yle",
+        "title": "Kotiseutuyhdistys esittää Niinisalon sotilaskodin suojelua – Museovirasto on jo puoltanut purkamista",
+        "summary": "Niinisalon sotilaskoti on tarkoitus purkaa uuden valmistuttua vuoden 2027 lopulla. Kankaanpää Seura haluaa suojella 30-luvulla rakennetun sotilaskodin.",
+        "url": "https://yle.fi/a/74-20264107?origin=rss",
+        "published_at": "2026-12-31T12:57:39Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z",
+        "locations": [
+            {
+                "municipality": "Kankaanpää",
+                "municipality_code": "214",
+                "region": "Satakunta",
+                "region_code": "04",
+                "matched_text": "Kankaanpää",
+                "location_level": "municipality",
+                "latitude": 61.922594,
+                "longitude": 22.337994
+            }
+        ],
+        "primary_location": "Kankaanpää",
+        "location_status": "identified"
+    },
+    {
+        "id": "fd453fab144eb90ce2d1ae0bcb0f441f1bb441451375ce3f3bcf23963e6972bb",
+        "source": "Yle",
+        "title": "Poliisi epäilee tappoa Vantaan Havukoskella – uhri ja epäilty olivat samassa seurueessa",
+        "summary": "Vantaan Havukoskella tapahtui torstaina epäilty tappo, poliisi tiedottaa.",
+        "url": "https://yle.fi/a/74-20264666?origin=rss",
+        "published_at": "2026-12-31T12:15:40Z",
+        "collected_at": "2026-12-31T14:17:10.282396Z",
+        "locations": [
+            {
+                "municipality": "Vantaa",
+                "municipality_code": "092",
+                "region": "Uusimaa",
+                "region_code": "01",
+                "matched_text": "Vantaan",
+                "location_level": "municipality",
+                "latitude": 60.317115,
+                "longitude": 24.951155
+            }
+        ],
+        "primary_location": "Vantaa",
+        "location_status": "identified"
     }
 ]
