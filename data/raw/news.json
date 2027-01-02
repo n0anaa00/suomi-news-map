@@ -1042,5 +1042,185 @@
         "url": "https://yle.fi/a/74-20264642?origin=rss",
         "published_at": "2026-12-31T10:36:13Z",
         "collected_at": "2026-12-31T14:17:10.282396Z"
+    },
+    {
+        "id": "5970b28665baf9e5fe2e280e0872c5ec8b92eee6c55b85c71b937c7f4e7f41b2",
+        "source": "Yle",
+        "title": "Trump kommentoi Iraniin tehtyjä iskuja medialle – Yle seuraa suorana",
+        "summary": "Yhdysvaltain presidentti Donald Trump kommentoi Iraniin tehtyjä iskuja Mar-a-Lagon kartanoltaan.",
+        "url": "https://yle.fi/a/74-20264838?origin=rss",
+        "published_at": "2027-01-02T13:45:10Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "e81ef7b6e8d37f83a9d54341b7ea7462c0cbbf5837041a147b0b813e9718e3be",
+        "source": "Yle",
+        "title": "Surkea lumitilanne tuo tungosta Tampereen kansallisiin hiihtokisoihin",
+        "summary": "Etelä-Suomessa on peruttu hiihtokisoja lumipulan vuoksi. Tampereella hiihdetään tavallista lyhyemmillä radoilla.",
+        "url": "https://yle.fi/a/74-20264822?origin=rss",
+        "published_at": "2027-01-02T13:08:05Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "9d71275f4f9efc731406ceae0637029c386b21f43b0c1801565ca89c61c03b14",
+        "source": "Yle",
+        "title": "Ranualla bussionnettomuus – kyydissä 57 matkustajaa",
+        "summary": "Lapin pelastuslaitoksen mukaan kukaan ei olisi loukkaantunut, sillä bussi on pysynyt pystyssä.",
+        "url": "https://yle.fi/a/74-20264837?origin=rss",
+        "published_at": "2027-01-02T13:06:15Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "2f6c9f090bf5514632c8b79a4a62bc8c0095459ae9d1e7584fc90b5c03434247",
+        "source": "Yle",
+        "title": "Vantaalainen abiturientti Adama Bah oli otettu, kun presidentti Stubb mainitsi hänet uudenvuodenpuheessaan",
+        "summary": "Yle tavoitti abiturientti Adama Bah'n, jonka nimi nousi esiin tasavallan presidentin pitämässä uudenvuoden puheessa.",
+        "url": "https://yle.fi/a/74-20264780?origin=rss",
+        "published_at": "2027-01-02T11:15:15Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "b6b6563873640e35d4e62174da1a9699a611e3d922e4e4dc003c0969ff4bbcaf",
+        "source": "Yle",
+        "title": "Ulkoasiainvaliokunnan puheenjohtaja Koskinen iskuista Iraniin: Suomen esiinnyttävä yhtenäisenä EU:n kanssa",
+        "summary": "Ulkoministeri Elina Valtonen kertoo viestipalvelu X:ssä pitävänsä sotatoimien jatkumista Lähi-idässä erittäin huolestuttavana.",
+        "url": "https://yle.fi/a/74-20264828?origin=rss",
+        "published_at": "2027-01-02T11:12:25Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "04f02c50592d98fc805426b86c6dcf9d54d61adecc267a352bbd24c3723f9cad",
+        "source": "Yle",
+        "title": "Vuoden 2026 outo perintö: Yhdysvalloissa MAGA-liike heikkeni, mutta radikaali oikeisto saattaa voimistua Euroopassa",
+        "summary": "Vuoden 2027 aluksi Yhdysvallat ja Israel aloittivat uuden iskujen sarjan Iraniin. Se oli suoraa jatkoa Trumpin viime vuonna tekemiin päätöksiin.",
+        "url": "https://yle.fi/a/74-20264664?origin=rss",
+        "published_at": "2027-01-02T10:31:20Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "1c75fc754a71ffbdaca58737c996f5a16d102959c653b4b8a30fef6da3249143",
+        "source": "Yle",
+        "title": "Lääkäriksi opiskelevat hoitivat potilaita yksin, kunnes rikosilmoitus paljasti hyvinvointialueen laittoman toiminnan",
+        "summary": "Valvontaviranomaiset löysivät vakavia puutteita lääkäriopiskelijoiden ohjauksesta Joensuun ja Kuopion päivystyksissä.",
+        "url": "https://yle.fi/a/74-20264161?origin=rss",
+        "published_at": "2027-01-02T07:09:13Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "fe014d896a666cfa04ff7e070ec478b1b8e2626f3786bc3a833aab83501e90de",
+        "source": "Yle",
+        "title": "Öljyn hinta nousee taas – loppuvuoden rauhallisempi jakso jäi lyhyeksi",
+        "summary": "OP:n johtava ekonomisti Tomi Kortela sanoo, että Suomen talouden keskeinen riski toteutui heti. Lopullinen vaikutus riippuu kriisin pituudesta.",
+        "url": "https://yle.fi/a/74-20264814?origin=rss",
+        "published_at": "2027-01-02T06:29:14Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "3e6ae246f99b21dfd124f9598d85baa3e034de0c180b594d14e3ff81fde4e342",
+        "source": "Yle",
+        "title": "Professori Hannu Juusola Iran-iskuista: ”Tässä on iso vaara, että tämä karkaa käsistä”",
+        "summary": "Yhdysvaltojen ja Israelin hyökkäyksen tavoitteena on muuttaa Iranin johdon asennetta Yhdysvaltoja kohtaan voimakkaalla iskulla, arvioi asiantuntija.",
+        "url": "https://yle.fi/a/74-20264811?origin=rss",
+        "published_at": "2027-01-02T05:37:36Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "bf85b5e347f897f2d0bb01f963f7f4361218d12e0c6fdb68d285a47f0fc400ae",
+        "source": "Yle",
+        "title": "Tämän tiedämme nyt Yhdysvaltojen ja Israelin iskuista Iraniin",
+        "summary": "Iskut tehtiin lauantain vastaisena yönä Suomen aikaa. Kokosimme tähän artikkeliin tärkeimmät tiedot.",
+        "url": "https://yle.fi/a/74-20264807?origin=rss",
+        "published_at": "2027-01-02T05:23:19Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "775a24b0b6041a52d9d078dd8f31170c6ced9f0e2d8ffd180d42bc1852248356",
+        "source": "Yle",
+        "title": "Amani Al-mehsenin kolumni: Nuoret mielenosoittajat ovat erityisen ärsyttäviä",
+        "summary": "Nuoret protestoijat ovat muuttaneet maailmaa kautta aikain. Miksi he aiheuttavat meissä niin syvää ärtymystä, Al-mehsen kysyy.",
+        "url": "https://yle.fi/a/74-20264251?origin=rss",
+        "published_at": "2027-01-02T05:00:35Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "b7b586b7ad345233e524506cab3d39ac78916103913d7ec76551d565872123c4",
+        "source": "Yle",
+        "title": "Presidentin kanslia salaa Stubbin ja Putinin puhelun tekstimuistion",
+        "summary": null,
+        "url": "https://yle.fi/a/74-20264809?origin=rss",
+        "published_at": "2027-01-02T04:39:42Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "a6a1293392942d1a1be87c73dca5a4b5cd39a5e3af30bf4a8e5e40b5279cab8e",
+        "source": "Yle",
+        "title": "Sää jatkuu pilvisenä ja epävakaisena: huonosta ajokelistä varoituksia pohjoiseen",
+        "summary": "Pohjoisessa on alimmillaan seitsemän astetta pakkasta.",
+        "url": "https://yle.fi/a/74-20264808?origin=rss",
+        "published_at": "2027-01-02T04:15:29Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "0d93858c32bba11936810cb286df5d1fb5d43d9bbcbe73b4a4ef04da914a584c",
+        "source": "Yle",
+        "title": "Yhdysvallat pudotti ”kaikkien pommien äidin” iranilaiselle saarelle – tällainen GBU-43 on",
+        "summary": "Pommin käyttö ensimmäistä kertaa Yhdysvaltain iskuissa Iraniin merkitsee huomattavaa tilanteen kärjistymistä.",
+        "url": "https://yle.fi/a/74-20264806?origin=rss",
+        "published_at": "2027-01-02T04:05:25Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "0b7572af511c21388495c119d5c6d9d1588699f883ed1271111e67a0fa3cfe39",
+        "source": "Yle",
+        "title": "Analyysi: Trump iski taas Iraniin – vaarana hallitsematon sota ja maailmantalouden kriisi",
+        "summary": "Trump iski isosti Iraniin pari päivää ennen kongressin vallanvaihtoa. Vaikuttiko sisäpolitiikka ajoitukseen, kysyy Yhdysvaltain-kirjeenvaihtaja Rosa Kettumäki.",
+        "url": "https://yle.fi/a/74-20264805?origin=rss",
+        "published_at": "2027-01-02T03:44:44Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "b911e4e98542ac79562efefbada86913cfc9dff12c2e1cabecee56cc9a5f00ef",
+        "source": "Yle",
+        "title": "Trump vahvistaa: Yhdysvallat iski Iraniin",
+        "summary": "Trump varoitti, että jos Iran hyökkää alueellista energiainfrastruktuuria vastaan, Iranin kohteet ”tuhotaan samanaikaisesti täysin”.",
+        "url": "https://yle.fi/a/74-20264804?origin=rss",
+        "published_at": "2027-01-01T23:39:37Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "5d40203e648ba6b3591ced1ebdb765cfa1add2fbe988f24b42740f87f2e61a9f",
+        "source": "Yle",
+        "title": "Kolumbiassa liki 30 kuoli iskuissa huumeiden salakuljettajia vastaan",
+        "summary": "Kyseessä on suurin ilmaiskujen aiheuttama uhriluku aseellisille ryhmille sen jälkeen, kun presidentti Abelardo de la Espriella nousi valtaan elokuussa.",
+        "url": "https://yle.fi/a/74-20264802?origin=rss",
+        "published_at": "2027-01-01T22:24:12Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "3da48b347053744bb908b3a082741f4d62ff769fc1a19344e03fb2ada9a8a306",
+        "source": "Yle",
+        "title": "WSJ: Yhdysvallat siirtää sotilaskalustoa mahdollista uutta Kuuba-iskua varten",
+        "summary": "Sotakalusto siirretään paikoilleen mahdollista toista iskukierrosta varten, jos Yhdysvaltain presidentti Donald Trump määrää sellaisen.",
+        "url": "https://yle.fi/a/74-20264801?origin=rss",
+        "published_at": "2027-01-01T21:30:18Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "545329ab82e63676158e44aa11b1b599b04de0275f4b6e5319c5f6a18100788d",
+        "source": "Yle",
+        "title": "Kuhmoisissa valtatie 24:llä palanut kuorma-auto on saatu sammumaan",
+        "summary": "Palon syttymissyyksi epäillään teknistä vikaa.",
+        "url": "https://yle.fi/a/74-20264795?origin=rss",
+        "published_at": "2027-01-01T18:26:57Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
+    },
+    {
+        "id": "ecc4db716bef57546bec9f36c308bc6065f07fdaa90ed06158a328d1dfc945ae",
+        "source": "Yle",
+        "title": "Lavastajasiskokset rakentavat Häyhä-elokuvaan maailman, jonka tärkeimmästä lavasteesta vastaa kuitenkin luonto",
+        "summary": "Häyhä-elokuvaa kuvataan Pohjois-Savossa koko kevät. Lavastuksen ja rekvisiitan Seinäjoella tehneet siskokset muuttavat myös kuvauspaikalle.",
+        "url": "https://yle.fi/a/74-20253011?origin=rss",
+        "published_at": "2027-01-01T18:00:32Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z"
     }
 ]

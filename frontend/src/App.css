@@ -3,7 +3,7 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: #f8fafc;
+  background: #7b9ec2;
 }
 
 .app-header {
@@ -12,13 +12,13 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #ffffff;
+  background: #16f9c4;
   border-bottom: 1px solid #e2e8f0;
   z-index: 1000;
 }
 
 .string {
-  color: #334155;
+  color: #99a3af;
   font-size: 14px;
   font-weight: 600;
 }
@@ -32,7 +32,7 @@
 
 .app-header p {
   margin: 5px 0 0;
-  color: #64748b;
+  color: #0f172a;
   font-size: 14px;
 }
 
@@ -128,4 +128,61 @@
   .news-map {
     height: calc(100vh - 82px);
   }
+}
+
+
+
+/* Individual municipality news markers */
+
+
+/* Individual municipality news markers */
+
+.news-marker-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.news-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: #16f9c4;
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 2px 7px rgba(15, 23, 42, 0.3);
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.news-marker:hover {
+  background: #00dba8;
+  transform: scale(1.12);
+}
+
+/* Municipality cluster markers */
+
+.marker-cluster-small,
+.marker-cluster-medium,
+.marker-cluster-large {
+  background-color: rgba(22, 249, 196, 0.30);
+}
+
+.marker-cluster-small div,
+.marker-cluster-medium div,
+.marker-cluster-large div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background-color: #16f9c4;
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 800;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 7px rgba(15, 23, 42, 0.3);
 }

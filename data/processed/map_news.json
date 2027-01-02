@@ -435,5 +435,84 @@
         ],
         "primary_location": "Vantaa",
         "location_status": "identified"
+    },
+    {
+        "id": "e81ef7b6e8d37f83a9d54341b7ea7462c0cbbf5837041a147b0b813e9718e3be",
+        "source": "Yle",
+        "title": "Surkea lumitilanne tuo tungosta Tampereen kansallisiin hiihtokisoihin",
+        "summary": "Etelä-Suomessa on peruttu hiihtokisoja lumipulan vuoksi. Tampereella hiihdetään tavallista lyhyemmillä radoilla.",
+        "url": "https://yle.fi/a/74-20264822?origin=rss",
+        "published_at": "2027-01-02T13:08:05Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z",
+        "locations": [
+            {
+                "municipality": "Tampere",
+                "municipality_code": "837",
+                "region": "Pirkanmaa",
+                "region_code": "06",
+                "matched_text": "Tampereen",
+                "location_level": "municipality",
+                "latitude": 61.64929,
+                "longitude": 23.921902
+            }
+        ],
+        "primary_location": "Tampere",
+        "location_status": "identified"
+    },
+    {
+        "id": "1c75fc754a71ffbdaca58737c996f5a16d102959c653b4b8a30fef6da3249143",
+        "source": "Yle",
+        "title": "Lääkäriksi opiskelevat hoitivat potilaita yksin, kunnes rikosilmoitus paljasti hyvinvointialueen laittoman toiminnan",
+        "summary": "Valvontaviranomaiset löysivät vakavia puutteita lääkäriopiskelijoiden ohjauksesta Joensuun ja Kuopion päivystyksissä.",
+        "url": "https://yle.fi/a/74-20264161?origin=rss",
+        "published_at": "2027-01-02T07:09:13Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z",
+        "locations": [
+            {
+                "municipality": "Joensuu",
+                "municipality_code": "167",
+                "region": "Pohjois-Karjala",
+                "region_code": "12",
+                "matched_text": "Joensuun",
+                "location_level": "municipality",
+                "latitude": 62.652027,
+                "longitude": 30.449999
+            },
+            {
+                "municipality": "Kuopio",
+                "municipality_code": "297",
+                "region": "Pohjois-Savo",
+                "region_code": "11",
+                "matched_text": "Kuopion",
+                "location_level": "municipality",
+                "latitude": 63.011508,
+                "longitude": 28.17412
+            }
+        ],
+        "primary_location": "Joensuu",
+        "location_status": "identified"
+    },
+    {
+        "id": "ecc4db716bef57546bec9f36c308bc6065f07fdaa90ed06158a328d1dfc945ae",
+        "source": "Yle",
+        "title": "Lavastajasiskokset rakentavat Häyhä-elokuvaan maailman, jonka tärkeimmästä lavasteesta vastaa kuitenkin luonto",
+        "summary": "Häyhä-elokuvaa kuvataan Pohjois-Savossa koko kevät. Lavastuksen ja rekvisiitan Seinäjoella tehneet siskokset muuttavat myös kuvauspaikalle.",
+        "url": "https://yle.fi/a/74-20253011?origin=rss",
+        "published_at": "2027-01-01T18:00:32Z",
+        "collected_at": "2027-01-02T13:58:44.485688Z",
+        "locations": [
+            {
+                "municipality": "Seinäjoki",
+                "municipality_code": "743",
+                "region": "Etelä-Pohjanmaa",
+                "region_code": "14",
+                "matched_text": "Seinäjoella",
+                "location_level": "municipality",
+                "latitude": 62.702552,
+                "longitude": 23.019217
+            }
+        ],
+        "primary_location": "Seinäjoki",
+        "location_status": "identified"
     }
 ]

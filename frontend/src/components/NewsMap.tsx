@@ -1,12 +1,16 @@
 
-import { useMemo } from "react";
+import { useEffect, useMemo } from "react";
 
 import {
   MapContainer,
   TileLayer,
-  CircleMarker,
+  Marker,
   Popup,
+  useMap,
 } from "react-leaflet";
+
+import MarkerClusterGroup from "react-leaflet-cluster";
+import { divIcon } from "leaflet";
 
 import type {
   NewsItem,
@@ -14,9 +18,36 @@ import type {
 } from "../types/news";
 
 import "leaflet/dist/leaflet.css";
+import "react-leaflet-cluster/dist/assets/MarkerCluster.css";
+import "react-leaflet-cluster/dist/assets/MarkerCluster.Default.css";
+
+const FINLAND_BOUNDS: [[number, number], [number, number]] = [
+  [59.5, 19.0],
+  [70.1, 31.6],
+];
+
+const MAP_BOUNDS: [[number, number], [number, number]] = [
+  [58.8, 18.0],
+  [70.8, 32.8],
+];
 
 interface NewsMapProps {
   news: NewsItem[];
+}
+
+function MapViewController() {
+  const map = useMap();
+
+  useEffect(() => {
+    map.fitBounds(FINLAND_BOUNDS, {
+      paddingTopLeft: [16, 16],
+      paddingBottomRight: [16, 16],
+      maxZoom: 6.5,
+      animate: false,
+    });
+  }, [map]);
+
+  return null;
 }
 
 function groupNewsByMunicipality(
@@ -53,7 +84,6 @@ function groupNewsByMunicipality(
 
       const municipality = municipalities.get(key)!;
 
-      // Estetään saman uutisen lisääminen kahdesti samaan kuntaan.
       if (
         !municipality.news.some(
           (existing) => existing.id === item.id
@@ -65,6 +95,26 @@ function groupNewsByMunicipality(
   });
 
   return Array.from(municipalities.values());
+}
+
+// Yksittäisen kunnan uutismerkki.
+function createNewsIcon(newsCount: number) {
+  const size = Math.min(30 + newsCount * 2, 42);
+
+  return divIcon({
+    className: "news-marker-wrapper",
+    html: `
+      <div
+        class="news-marker"
+        style="width:${size}px;height:${size}px"
+      >
+        <span>${newsCount}</span>
+      </div>
+    `,
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2],
+    popupAnchor: [0, -size / 2],
+  });
 }
 
 function formatDate(date: string): string {
@@ -90,77 +140,80 @@ export default function NewsMap({ news }: NewsMapProps) {
     <MapContainer
       center={[64.5, 26]}
       zoom={5}
-      minZoom={4}
+      minZoom={4.5}
       maxZoom={12}
-      maxBounds={[
-        [58, 18],
-        [71.8, 33],
-      ]}
+      maxBounds={MAP_BOUNDS}
+      maxBoundsViscosity={0.9}
+      zoomSnap={0.25}
       className="news-map"
       scrollWheelZoom={true}
     >
+      <MapViewController />
+
       <TileLayer
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
       />
 
-      {municipalities.map((municipality) => (
-        <CircleMarker
-          key={municipality.municipality}
-          center={[
-            municipality.latitude,
-            municipality.longitude,
-          ]}
-          radius={Math.min(
-            9 + municipality.news.length * 2,
-            20
-          )}
-          pathOptions={{
-            color: "#ffffff",
-            weight: 2,
-            fillColor: "#2563eb",
-            fillOpacity: 0.85,
-          }}
-        >
-          <Popup minWidth={280} maxWidth={360}>
-            <div className="municipality-popup">
-              <h2>{municipality.municipality}</h2>
+      <MarkerClusterGroup
+        chunkedLoading
+        maxClusterRadius={70}
+        showCoverageOnHover={false}
+        zoomToBoundsOnClick={true}
+        spiderfyOnMaxZoom={true}
+        animate={true}
+        animateAddingMarkers={false}
 
-              <p className="news-count">
-                {municipality.news.length} uutista
-              </p>
+      >
+        {municipalities.map((municipality) => (
+          <Marker
+            key={municipality.municipality}
+            position={[
+              municipality.latitude,
+              municipality.longitude,
+            ]}
+            icon={createNewsIcon(municipality.news.length)}
+          >
+            <Popup minWidth={280} maxWidth={360}>
+              <div className="municipality-popup">
+                <h2>{municipality.municipality}</h2>
 
-              {municipality.news.map((item) => (
-                <article
-                  key={item.id}
-                  className="popup-news"
-                >
-                  <h3>{item.title}</h3>
+                <p className="news-count">
+                  {municipality.news.length} uutista
+                </p>
 
-                  {item.summary && (
-                    <p>{item.summary}</p>
-                  )}
-
-                  <div className="popup-meta">
-                    <span>{item.source}</span>
-                    <span>
-                      {formatDate(item.published_at)}
-                    </span>
-                  </div>
-
-                  <a
-                    href={item.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                {municipality.news.map((item) => (
+                  <article
+                    key={item.id}
+                    className="popup-news"
                   >
-                    Lue alkuperäinen uutinen →
-                  </a>
-                </article>
-              ))}
-            </div>
-          </Popup>
-        </CircleMarker>
-      ))}
+                    <h3>{item.title}</h3>
+
+                    {item.summary && (
+                      <p>{item.summary}</p>
+                    )}
+
+                    <div className="popup-meta">
+                      <span>{item.source}</span>
+                      <span>
+                        {formatDate(item.published_at)}
+                      </span>
+                    </div>
+
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Lue alkuperäinen uutinen →
+                    </a>
+                  </article>
+                ))}
+              </div>
+            </Popup>
+          </Marker>
+        ))}
+      </MarkerClusterGroup>
     </MapContainer>
   );
 }
